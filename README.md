@@ -1,6 +1,6 @@
 # 🛍️ ASOS Online Retail Analytics — End-to-End BIDM Capstone Project
 
-An end-to-end Business Intelligence and Data Mining (BIDM) solution analyzing **ASOS online retail operations** (`2024-01-01` to `2025-12-31`, currency: **GBP £**). The project transforms raw transactional order lines into a governed **Medallion Data Warehouse (SQL Server)**, executes multi-dimensional **OLAP analytics**, builds predictive **Data Mining models (Python)**, and delivers interactive **Power BI dashboards** alongside **Executive Business Recommendations**.
+An end-to-end Business Intelligence and Data Mining (BIDM) solution analyzing **ASOS online retail operations** (`2024-01-01` to `2025-12-31`, currency: **GBP £**). The project transforms raw transactional order lines into a governed **Medallion Data Warehouse (SQL Server)**, executes multi-dimensional **OLAP analytics**, builds predictive **Data Mining models (Python)**, and delivers interactive **Power BI dashboard** & **Python dashboard**  alongside **Executive Business Recommendations**.
 
 ---
 
