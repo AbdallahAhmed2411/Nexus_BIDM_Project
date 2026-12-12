@@ -7,10 +7,11 @@ An end-to-end Business Intelligence and Data Mining (BIDM) solution analyzing **
 ## 🎯 Business Context 
 *While management recognizes that the company is growing, there is no unified, clear visibility to answer key operational questions, leaving decisions to be driven by intuition rather than data:
 
-*True Revenue Drivers: It is unclear which specific categories and products generate the highest net revenue (after accounting for cancellations and returns).
+**True Revenue Drivers: It is unclear which specific categories and products generate the highest net revenue (after accounting for cancellations and returns).
 
-*Returns & Unmeasured Discounts: High return rates are eroding a significant portion of sales, while discounts are being applied without measuring their actual impact on profitability.
+**Returns & Unmeasured Discounts: High return rates are eroding a significant portion of sales, while discounts are being applied without measuring their actual impact on profitability.
 
+**Lack of Segmentation & Breakdowns: There is no clear customer segmentation based on lifetime value, nor any comparative performance tracking across countries, devices, and payment methods.
 
 
 ---
