@@ -4,11 +4,14 @@ An end-to-end Business Intelligence and Data Mining (BIDM) solution analyzing **
 
 ---
 
-## 🎯 Business Context & Stakeholders
-The analytical framework is designed to answer **10 Core Business Questions (BQ1–BQ10)** for two primary executive stakeholders:
-* **Sophie Bennett (Head of Merchandising & Operations — BQ1 to BQ5):** Focuses on revenue trends, category/sub-category performance, return loss mitigation, discount effectiveness, and market basket cross-selling.
-* **Marcus Hale (Head of Customer Experience & Growth — BQ6 to BQ9):** Focuses on geographic market performance (AOV & revenue per customer), demographic segmentation, device/payment preferences, and RFM customer retention.
-* **Joint Strategic Initiative (BQ10):** Predictive Return Risk Modeling to flag high-risk order lines prior to fulfillment.
+## 🎯 Business Context 
+*While management recognizes that the company is growing, there is no unified, clear visibility to answer key operational questions, leaving decisions to be driven by intuition rather than data:
+
+*True Revenue Drivers: It is unclear which specific categories and products generate the highest net revenue (after accounting for cancellations and returns).
+
+*Returns & Unmeasured Discounts: High return rates are eroding a significant portion of sales, while discounts are being applied without measuring their actual impact on profitability.
+
+
 
 ---
 
