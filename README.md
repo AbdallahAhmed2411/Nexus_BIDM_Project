@@ -11,22 +11,17 @@ SQL Server Data Warehouse (Medallion) · OLAP · Python Data Mining · Power BI 
   <img src="https://img.shields.io/badge/Power%20BI-DAX-F2C811?logo=powerbi&logoColor=black" alt="Power BI">
   <img src="https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/Streamlit-Plotly-FF4B4B?logo=streamlit&logoColor=white" alt="Streamlit">
-  <img src="https://img.shields.io/badge/Data-Synthetic-38BDF8" alt="Synthetic data">
 </p>
-
-> **Data disclaimer.** The dataset is **synthetic** (programmatically generated). It reproduces the structure of ASOS-style retail data but is **not** actual ASOS data. Names and figures are used for academic purposes only.
 
 ---
 
 ## Business Problem
 
-ASOS, a UK online fashion and beauty retailer, is growing, but management has **no single, trusted view** of the business. As a result, important decisions are made on intuition instead of data. Three problems stand out:
+While management recognizes that the company is growing, there is no unified, clear visibility to answer key operational questions, leaving decisions to be driven by intuition rather than data:
 
-| # | Business Challenge | Impact |
-|---|---|---|
-| 1 | It is unclear **which categories and products generate the highest true revenue**, once cancellations and returns are taken into account. | Budget and inventory are not allocated to the products that really perform. |
-| 2 | **Returns consume a large share of sales**, and **discounts are distributed without measuring their effect.** | Every return is lost revenue plus shipping and processing cost. |
-| 3 | There is **no value-based customer segmentation**, and no clear comparison across **countries, devices and payment methods**. | Marketing relies on generic campaigns instead of targeted ones. |
+* **True Revenue Drivers:** It is unclear which specific categories and products generate the highest net revenue (after accounting for cancellations and returns).
+* **Returns & Unmeasured Discounts:** High return rates are eroding a significant portion of sales, while discounts are being applied without measuring their actual impact on profitability.
+* **Lack of Segmentation & Breakdowns:** There is no clear customer segmentation based on lifetime value, nor any comparative performance tracking across countries, devices, and payment methods.
 
 ### Project Objective
 
@@ -123,7 +118,13 @@ The raw orders file is loaded into a **Medallion** warehouse:
 
 ### Power BI
 
-Two dashboards, each built for one stakeholder, on top of the Gold star schema.
+A Home Page plus two dashboards, each built for one stakeholder, on top of the Gold star schema.
+
+**Home Page**
+
+<p align="center">
+  <img src="powerbi/screenshots/powerbi_screenshots_home_page.png" alt="Power BI dashboard: Home Page" width="100%">
+</p>
 
 **Merchandising & Returns**
 
@@ -168,7 +169,7 @@ Detailed findings, each linked to the business problem above:
 Nexus_BIDM_Project/
 ├── README.md
 ├── data/
-│   ├── raw/                 Data_Raw_ASOS_Style_Orders.csv (synthetic orders, input of the Bronze layer)
+│   ├── raw/                 Data_Raw_ASOS_Style_Orders.csv (raw orders, input of the Bronze layer)
 │   └── processed/           Cleaned data and feature files used by the notebooks
 ├── docs/
 │   ├── 01_Business_Context_and_KPIs.md / .docx    Stage 1
