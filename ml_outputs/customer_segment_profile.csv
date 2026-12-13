@@ -1,0 +1,6 @@
+segment_name,customers,avg_R,avg_F,avg_M,net_revenue,customer_pct,revenue_pct
+Champions,560,46.88,6.32,437.37,244925.04,18.67,45.8
+Promising / Recent,529,35.87,2.15,134.73,71273.09,17.63,13.33
+At-Risk Regulars,814,233.51,2.97,203.34,165520.34,27.13,30.95
+Lost / One-Time Buyers,941,321.87,1.12,56.36,53033.0,31.37,9.92
+No Delivered Orders,156,297.93,0.0,0.0,0.0,5.2,0.0

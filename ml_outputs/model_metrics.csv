@@ -1,0 +1,6 @@
+model,split,threshold,accuracy,precision,recall,f1,roc_auc,pr_auc,tn,fp,fn,tp,is_final_model
+Majority baseline,test,0.5,0.7758,0.0,0.0,0.0,0.5,0.2242,2488,0,719,0,False
+Logistic Regression,test,0.5,0.6099,0.3231,0.6759,0.4372,0.6918,0.3908,1470,1018,233,486,False
+Logistic Regression (tuned threshold),test,0.52,0.6367,0.3353,0.6314,0.438,0.6918,0.3908,1588,900,265,454,True
+Random Forest,test,0.5,0.6227,0.3235,0.6259,0.4265,0.6801,0.3727,1547,941,269,450,False
+Random Forest (tuned threshold),test,0.5,0.6227,0.3235,0.6259,0.4265,0.6801,0.3727,1547,941,269,450,False
