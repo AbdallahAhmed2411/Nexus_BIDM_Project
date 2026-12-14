@@ -158,7 +158,7 @@ Detailed findings, each linked to the business problem above:
 | Data warehouse & data quality | 2 | [`reports/Data_Warehouse_and_DQ_Report.docx`](reports/Data_Warehouse_and_DQ_Report.docx) |
 | OLAP insights, ROLAP architecture & recommendations | 3 | [`reports/OLAP_Insights_Report.docx`](reports/OLAP_Insights_Report.docx) |
 | Data mining model evaluation | 5 | [`reports/Model_Evaluation_Report.docx`](reports/Model_Evaluation_Report.docx) |
-| Power BI & dashboards insights and recommendations | 6 | `reports/PowerBI_Insights_Report.docx`  |
+| Power BI & dashboards insights and recommendations | 6 | [`reports/PowerBI_Insights_Report.docx`](reports/PowerBI_Insights_Report.docx) |
 | Consolidated business insights & recommendations | 7 | [`reports/Business_Insights_and_Recommendations.docx`](reports/Business_Insights_and_Recommendations.docx) |
 
 ---
