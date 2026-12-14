@@ -1,0 +1,3001 @@
+customer_id,R,F,M,cluster,segment_name
+C00001,12,5,89.44,1,Promising / Recent
+C00002,176,3,313.95,2,At-Risk Regulars
+C00003,306,0,0.0,-1,No Delivered Orders
+C00004,32,4,307.32,3,Champions
+C00005,265,1,37.99,0,Lost / One-Time Buyers
+C00006,306,2,188.66,2,At-Risk Regulars
+C00007,438,2,97.36,2,At-Risk Regulars
+C00008,13,4,331.94,3,Champions
+C00009,172,6,518.92,3,Champions
+C00010,82,3,222.85,2,At-Risk Regulars
+C00011,2,4,109.56,1,Promising / Recent
+C00012,32,7,222.88,3,Champions
+C00013,92,1,90.67,0,Lost / One-Time Buyers
+C00014,510,1,65.98,0,Lost / One-Time Buyers
+C00015,23,4,214.93,3,Champions
+C00016,257,6,414.24,2,At-Risk Regulars
+C00017,174,1,19.99,0,Lost / One-Time Buyers
+C00018,208,1,111.97,0,Lost / One-Time Buyers
+C00019,35,4,216.02,3,Champions
+C00020,47,5,500.35,3,Champions
+C00021,117,3,195.97,2,At-Risk Regulars
+C00022,233,6,484.95,2,At-Risk Regulars
+C00023,331,2,62.96,0,Lost / One-Time Buyers
+C00024,11,3,122.37,1,Promising / Recent
+C00025,24,8,759.98,3,Champions
+C00026,176,2,176.96,2,At-Risk Regulars
+C00027,233,2,90.96,2,At-Risk Regulars
+C00028,187,2,100.96,2,At-Risk Regulars
+C00029,96,4,316.41,2,At-Risk Regulars
+C00030,394,0,0.0,-1,No Delivered Orders
+C00031,291,1,41.99,0,Lost / One-Time Buyers
+C00032,394,0,0.0,-1,No Delivered Orders
+C00033,395,1,159.96,0,Lost / One-Time Buyers
+C00034,73,1,121.98,1,Promising / Recent
+C00035,21,7,598.42,3,Champions
+C00036,64,1,47.97,0,Lost / One-Time Buyers
+C00037,48,5,212.9,3,Champions
+C00038,11,2,165.97,1,Promising / Recent
+C00039,45,7,622.69,3,Champions
+C00040,35,3,73.16,1,Promising / Recent
+C00041,50,5,188.93,3,Champions
+C00042,248,1,26.99,0,Lost / One-Time Buyers
+C00043,51,8,762.14,3,Champions
+C00044,21,1,95.97,1,Promising / Recent
+C00045,193,1,204.97,2,At-Risk Regulars
+C00046,32,7,377.22,3,Champions
+C00047,275,3,79.97,2,At-Risk Regulars
+C00048,80,2,284.69,2,At-Risk Regulars
+C00049,102,1,38.97,0,Lost / One-Time Buyers
+C00050,15,2,74.97,1,Promising / Recent
+C00051,328,1,14.99,0,Lost / One-Time Buyers
+C00052,289,1,39.98,0,Lost / One-Time Buyers
+C00053,621,1,53.99,0,Lost / One-Time Buyers
+C00054,372,2,35.98,0,Lost / One-Time Buyers
+C00055,5,7,458.16,3,Champions
+C00056,171,6,231.67,2,At-Risk Regulars
+C00057,622,1,20.49,0,Lost / One-Time Buyers
+C00058,332,3,186.71,2,At-Risk Regulars
+C00059,12,0,0.0,-1,No Delivered Orders
+C00060,520,1,97.42,0,Lost / One-Time Buyers
+C00061,1,3,393.34,3,Champions
+C00062,6,4,300.92,3,Champions
+C00063,469,3,196.33,2,At-Risk Regulars
+C00064,24,3,176.94,1,Promising / Recent
+C00065,419,2,98.86,2,At-Risk Regulars
+C00066,215,0,0.0,-1,No Delivered Orders
+C00067,60,4,119.96,2,At-Risk Regulars
+C00068,17,1,145.98,1,Promising / Recent
+C00069,38,4,180.12,3,Champions
+C00070,34,6,415.91,3,Champions
+C00071,38,2,109.12,1,Promising / Recent
+C00072,218,1,17.49,0,Lost / One-Time Buyers
+C00073,36,2,27.38,1,Promising / Recent
+C00074,69,2,178.46,1,Promising / Recent
+C00075,535,1,68.97,0,Lost / One-Time Buyers
+C00076,2,3,265.93,1,Promising / Recent
+C00077,576,1,9.99,0,Lost / One-Time Buyers
+C00078,400,4,240.6,2,At-Risk Regulars
+C00079,192,4,206.44,2,At-Risk Regulars
+C00080,112,2,74.97,0,Lost / One-Time Buyers
+C00081,155,1,49.98,0,Lost / One-Time Buyers
+C00082,144,1,62.97,0,Lost / One-Time Buyers
+C00083,35,7,248.89,3,Champions
+C00084,446,4,180.0,2,At-Risk Regulars
+C00085,356,3,292.09,2,At-Risk Regulars
+C00086,177,4,185.03,2,At-Risk Regulars
+C00087,172,1,86.98,0,Lost / One-Time Buyers
+C00088,241,1,16.79,0,Lost / One-Time Buyers
+C00089,101,2,77.28,1,Promising / Recent
+C00090,200,1,25.98,0,Lost / One-Time Buyers
+C00091,377,1,117.96,0,Lost / One-Time Buyers
+C00092,112,1,51.48,0,Lost / One-Time Buyers
+C00093,310,2,90.96,2,At-Risk Regulars
+C00094,176,3,105.2,2,At-Risk Regulars
+C00095,619,1,11.99,0,Lost / One-Time Buyers
+C00096,146,3,138.7,2,At-Risk Regulars
+C00097,51,2,111.97,1,Promising / Recent
+C00098,603,1,23.99,0,Lost / One-Time Buyers
+C00099,51,0,0.0,-1,No Delivered Orders
+C00100,25,4,164.34,1,Promising / Recent
+C00101,118,1,159.56,2,At-Risk Regulars
+C00102,39,3,296.93,1,Promising / Recent
+C00103,87,2,104.98,1,Promising / Recent
+C00104,92,2,87.98,1,Promising / Recent
+C00105,286,3,146.96,2,At-Risk Regulars
+C00106,661,1,164.97,0,Lost / One-Time Buyers
+C00107,485,1,131.98,0,Lost / One-Time Buyers
+C00108,226,5,595.65,2,At-Risk Regulars
+C00109,576,1,127.18,0,Lost / One-Time Buyers
+C00110,642,1,85.99,0,Lost / One-Time Buyers
+C00111,197,4,411.5,2,At-Risk Regulars
+C00112,453,1,39.99,0,Lost / One-Time Buyers
+C00113,4,1,24.64,1,Promising / Recent
+C00114,60,3,174.97,1,Promising / Recent
+C00115,171,0,0.0,-1,No Delivered Orders
+C00116,196,3,259.95,2,At-Risk Regulars
+C00117,316,1,42.99,0,Lost / One-Time Buyers
+C00118,63,2,118.56,1,Promising / Recent
+C00119,143,7,316.97,3,Champions
+C00120,219,1,63.07,0,Lost / One-Time Buyers
+C00121,148,3,125.17,2,At-Risk Regulars
+C00122,705,1,43.98,0,Lost / One-Time Buyers
+C00123,17,2,122.56,1,Promising / Recent
+C00124,557,1,81.98,0,Lost / One-Time Buyers
+C00125,186,3,324.48,2,At-Risk Regulars
+C00126,33,3,235.07,1,Promising / Recent
+C00127,337,1,126.98,0,Lost / One-Time Buyers
+C00128,148,2,195.43,2,At-Risk Regulars
+C00129,211,3,269.61,2,At-Risk Regulars
+C00130,264,3,104.46,2,At-Risk Regulars
+C00131,158,4,432.91,2,At-Risk Regulars
+C00132,197,1,18.49,0,Lost / One-Time Buyers
+C00133,219,2,101.76,2,At-Risk Regulars
+C00134,174,10,485.4,3,Champions
+C00135,85,3,147.75,2,At-Risk Regulars
+C00136,39,0,0.0,-1,No Delivered Orders
+C00137,287,2,60.18,0,Lost / One-Time Buyers
+C00138,5,6,371.8,3,Champions
+C00139,61,4,318.51,3,Champions
+C00140,487,2,74.98,0,Lost / One-Time Buyers
+C00141,535,1,77.32,0,Lost / One-Time Buyers
+C00142,201,2,69.97,0,Lost / One-Time Buyers
+C00143,22,5,419.93,3,Champions
+C00144,350,1,66.58,0,Lost / One-Time Buyers
+C00145,57,3,136.96,1,Promising / Recent
+C00146,590,2,167.75,2,At-Risk Regulars
+C00147,389,2,99.27,2,At-Risk Regulars
+C00148,122,3,295.92,2,At-Risk Regulars
+C00149,46,2,109.16,1,Promising / Recent
+C00150,13,4,333.59,3,Champions
+C00151,114,6,487.02,3,Champions
+C00152,24,4,201.93,3,Champions
+C00153,249,1,62.98,0,Lost / One-Time Buyers
+C00154,440,0,0.0,-1,No Delivered Orders
+C00155,53,3,236.36,1,Promising / Recent
+C00156,42,3,237.96,1,Promising / Recent
+C00157,61,3,328.16,2,At-Risk Regulars
+C00158,155,1,40.99,0,Lost / One-Time Buyers
+C00159,591,0,0.0,-1,No Delivered Orders
+C00160,361,2,128.96,2,At-Risk Regulars
+C00161,80,1,45.99,0,Lost / One-Time Buyers
+C00162,589,1,55.98,0,Lost / One-Time Buyers
+C00163,32,2,177.85,1,Promising / Recent
+C00164,5,5,353.4,3,Champions
+C00165,72,2,89.96,1,Promising / Recent
+C00166,188,1,105.99,0,Lost / One-Time Buyers
+C00167,353,1,28.48,0,Lost / One-Time Buyers
+C00168,223,6,492.37,3,Champions
+C00169,94,1,21.99,0,Lost / One-Time Buyers
+C00170,472,1,56.99,0,Lost / One-Time Buyers
+C00171,254,1,56.99,0,Lost / One-Time Buyers
+C00172,41,5,235.33,3,Champions
+C00173,329,1,82.98,0,Lost / One-Time Buyers
+C00174,182,1,41.99,0,Lost / One-Time Buyers
+C00175,11,2,42.98,1,Promising / Recent
+C00176,31,8,513.46,3,Champions
+C00177,104,1,107.98,0,Lost / One-Time Buyers
+C00178,22,1,158.96,1,Promising / Recent
+C00179,334,1,40.99,0,Lost / One-Time Buyers
+C00180,189,5,399.2,2,At-Risk Regulars
+C00181,541,1,51.29,0,Lost / One-Time Buyers
+C00182,108,1,100.48,0,Lost / One-Time Buyers
+C00183,222,2,131.95,2,At-Risk Regulars
+C00184,277,1,18.99,0,Lost / One-Time Buyers
+C00185,29,0,0.0,-1,No Delivered Orders
+C00186,399,3,270.96,2,At-Risk Regulars
+C00187,56,4,214.81,3,Champions
+C00188,206,3,212.93,2,At-Risk Regulars
+C00189,720,1,32.19,0,Lost / One-Time Buyers
+C00190,123,1,86.99,0,Lost / One-Time Buyers
+C00191,50,7,447.48,3,Champions
+C00192,34,2,58.97,1,Promising / Recent
+C00193,32,1,100.37,1,Promising / Recent
+C00194,285,0,0.0,-1,No Delivered Orders
+C00195,27,2,387.71,1,Promising / Recent
+C00196,18,1,72.99,1,Promising / Recent
+C00197,517,1,127.96,0,Lost / One-Time Buyers
+C00198,271,0,0.0,-1,No Delivered Orders
+C00199,8,5,268.91,3,Champions
+C00200,20,4,576.92,3,Champions
+C00201,9,4,421.31,3,Champions
+C00202,107,1,86.78,0,Lost / One-Time Buyers
+C00203,63,1,112.97,1,Promising / Recent
+C00204,184,3,85.87,2,At-Risk Regulars
+C00205,587,1,27.99,0,Lost / One-Time Buyers
+C00206,62,4,322.78,3,Champions
+C00207,424,1,57.58,0,Lost / One-Time Buyers
+C00208,39,1,138.57,1,Promising / Recent
+C00209,162,2,172.19,2,At-Risk Regulars
+C00210,126,0,0.0,-1,No Delivered Orders
+C00211,53,4,179.82,3,Champions
+C00212,545,2,23.33,0,Lost / One-Time Buyers
+C00213,155,1,14.69,0,Lost / One-Time Buyers
+C00214,19,5,304.78,3,Champions
+C00215,356,1,58.39,0,Lost / One-Time Buyers
+C00216,486,0,0.0,-1,No Delivered Orders
+C00217,354,1,42.97,0,Lost / One-Time Buyers
+C00218,32,4,289.81,3,Champions
+C00219,227,1,53.99,0,Lost / One-Time Buyers
+C00220,15,3,94.16,1,Promising / Recent
+C00221,63,2,48.77,1,Promising / Recent
+C00222,51,9,353.5,3,Champions
+C00223,24,4,199.72,3,Champions
+C00224,251,3,161.53,2,At-Risk Regulars
+C00225,38,2,42.87,1,Promising / Recent
+C00226,89,2,145.95,2,At-Risk Regulars
+C00227,235,3,179.05,2,At-Risk Regulars
+C00228,197,1,25.19,0,Lost / One-Time Buyers
+C00229,364,1,98.38,0,Lost / One-Time Buyers
+C00230,168,3,110.76,2,At-Risk Regulars
+C00231,113,0,0.0,-1,No Delivered Orders
+C00232,271,9,518.31,3,Champions
+C00233,24,1,39.99,1,Promising / Recent
+C00234,414,1,80.76,0,Lost / One-Time Buyers
+C00235,105,8,430.17,3,Champions
+C00236,65,6,303.49,3,Champions
+C00237,187,3,480.92,2,At-Risk Regulars
+C00238,99,2,85.47,1,Promising / Recent
+C00239,120,1,56.99,0,Lost / One-Time Buyers
+C00240,122,1,197.97,2,At-Risk Regulars
+C00241,479,1,17.49,0,Lost / One-Time Buyers
+C00242,19,1,47.99,1,Promising / Recent
+C00243,618,1,173.98,0,Lost / One-Time Buyers
+C00244,37,1,77.39,1,Promising / Recent
+C00245,316,1,19.99,0,Lost / One-Time Buyers
+C00246,172,2,65.78,0,Lost / One-Time Buyers
+C00247,67,4,219.55,2,At-Risk Regulars
+C00248,537,0,0.0,-1,No Delivered Orders
+C00249,403,0,0.0,-1,No Delivered Orders
+C00250,149,2,239.95,2,At-Risk Regulars
+C00251,715,1,31.98,0,Lost / One-Time Buyers
+C00252,593,1,83.98,0,Lost / One-Time Buyers
+C00253,42,1,29.78,0,Lost / One-Time Buyers
+C00254,381,2,132.97,2,At-Risk Regulars
+C00255,650,0,0.0,-1,No Delivered Orders
+C00256,368,1,34.98,0,Lost / One-Time Buyers
+C00257,350,2,54.98,0,Lost / One-Time Buyers
+C00258,203,6,352.7,2,At-Risk Regulars
+C00259,32,3,78.76,1,Promising / Recent
+C00260,118,4,267.51,2,At-Risk Regulars
+C00261,69,7,435.9,3,Champions
+C00262,126,2,128.97,2,At-Risk Regulars
+C00263,56,3,202.95,1,Promising / Recent
+C00264,173,2,178.43,2,At-Risk Regulars
+C00265,275,1,26.39,0,Lost / One-Time Buyers
+C00266,509,1,228.96,2,At-Risk Regulars
+C00267,62,5,243.18,3,Champions
+C00268,34,2,62.37,1,Promising / Recent
+C00269,3,10,677.5,3,Champions
+C00270,91,3,148.05,2,At-Risk Regulars
+C00271,33,12,823.56,3,Champions
+C00272,33,3,132.14,1,Promising / Recent
+C00273,48,0,0.0,-1,No Delivered Orders
+C00274,5,2,43.98,1,Promising / Recent
+C00275,153,1,204.97,2,At-Risk Regulars
+C00276,4,5,548.51,3,Champions
+C00277,114,1,55.98,0,Lost / One-Time Buyers
+C00278,20,0,0.0,-1,No Delivered Orders
+C00279,368,1,15.99,0,Lost / One-Time Buyers
+C00280,680,0,0.0,-1,No Delivered Orders
+C00281,551,1,19.99,0,Lost / One-Time Buyers
+C00282,698,0,0.0,-1,No Delivered Orders
+C00283,33,8,441.63,3,Champions
+C00284,54,1,17.49,0,Lost / One-Time Buyers
+C00285,425,1,60.98,0,Lost / One-Time Buyers
+C00286,2,2,141.95,1,Promising / Recent
+C00287,339,1,20.99,0,Lost / One-Time Buyers
+C00288,341,1,156.96,0,Lost / One-Time Buyers
+C00289,54,4,122.76,1,Promising / Recent
+C00290,46,12,675.1,3,Champions
+C00291,191,2,87.57,2,At-Risk Regulars
+C00292,50,1,232.95,1,Promising / Recent
+C00293,13,4,312.18,3,Champions
+C00294,16,2,84.97,1,Promising / Recent
+C00295,168,1,21.59,0,Lost / One-Time Buyers
+C00296,423,3,207.8,2,At-Risk Regulars
+C00297,287,1,79.86,0,Lost / One-Time Buyers
+C00298,67,3,348.93,2,At-Risk Regulars
+C00299,312,1,74.99,0,Lost / One-Time Buyers
+C00300,185,3,90.96,2,At-Risk Regulars
+C00301,31,3,114.96,1,Promising / Recent
+C00302,399,2,140.58,2,At-Risk Regulars
+C00303,203,1,72.99,0,Lost / One-Time Buyers
+C00304,32,1,101.97,1,Promising / Recent
+C00305,27,4,224.91,3,Champions
+C00306,119,1,66.87,0,Lost / One-Time Buyers
+C00307,43,1,39.68,1,Promising / Recent
+C00308,224,3,162.46,2,At-Risk Regulars
+C00309,214,1,74.06,0,Lost / One-Time Buyers
+C00310,42,4,418.66,3,Champions
+C00311,162,3,60.07,2,At-Risk Regulars
+C00312,38,3,95.52,1,Promising / Recent
+C00313,226,1,63.95,0,Lost / One-Time Buyers
+C00314,215,1,99.02,0,Lost / One-Time Buyers
+C00315,462,0,0.0,-1,No Delivered Orders
+C00316,390,0,0.0,-1,No Delivered Orders
+C00317,246,1,112.98,0,Lost / One-Time Buyers
+C00318,126,4,234.15,2,At-Risk Regulars
+C00319,32,1,23.79,0,Lost / One-Time Buyers
+C00320,87,1,18.99,0,Lost / One-Time Buyers
+C00321,15,2,66.48,1,Promising / Recent
+C00322,379,1,39.98,0,Lost / One-Time Buyers
+C00323,132,2,127.27,2,At-Risk Regulars
+C00324,31,3,145.47,1,Promising / Recent
+C00325,11,10,678.45,3,Champions
+C00326,207,2,158.97,2,At-Risk Regulars
+C00327,30,4,425.7,3,Champions
+C00328,88,1,83.97,0,Lost / One-Time Buyers
+C00329,591,1,72.99,0,Lost / One-Time Buyers
+C00330,308,2,117.47,2,At-Risk Regulars
+C00331,133,2,43.58,0,Lost / One-Time Buyers
+C00332,1,3,95.56,1,Promising / Recent
+C00333,33,1,37.73,1,Promising / Recent
+C00334,209,3,226.93,2,At-Risk Regulars
+C00335,244,0,0.0,-1,No Delivered Orders
+C00336,37,1,33.38,1,Promising / Recent
+C00337,202,1,86.99,0,Lost / One-Time Buyers
+C00338,391,1,242.15,2,At-Risk Regulars
+C00339,164,1,95.63,0,Lost / One-Time Buyers
+C00340,183,1,61.47,0,Lost / One-Time Buyers
+C00341,96,5,267.04,3,Champions
+C00342,197,1,48.93,0,Lost / One-Time Buyers
+C00343,80,0,0.0,-1,No Delivered Orders
+C00344,33,3,89.47,1,Promising / Recent
+C00345,241,3,83.97,2,At-Risk Regulars
+C00346,49,2,109.98,1,Promising / Recent
+C00347,205,3,120.97,2,At-Risk Regulars
+C00348,401,0,0.0,-1,No Delivered Orders
+C00349,85,1,24.99,0,Lost / One-Time Buyers
+C00350,35,3,185.19,1,Promising / Recent
+C00351,311,1,45.98,0,Lost / One-Time Buyers
+C00352,688,0,0.0,-1,No Delivered Orders
+C00353,112,2,212.96,2,At-Risk Regulars
+C00354,337,1,26.99,0,Lost / One-Time Buyers
+C00355,228,4,443.04,2,At-Risk Regulars
+C00356,334,3,121.06,2,At-Risk Regulars
+C00357,334,1,35.99,0,Lost / One-Time Buyers
+C00358,145,1,7.99,0,Lost / One-Time Buyers
+C00359,163,1,42.98,0,Lost / One-Time Buyers
+C00360,460,4,266.71,2,At-Risk Regulars
+C00361,41,5,378.91,3,Champions
+C00362,37,4,297.89,3,Champions
+C00363,27,1,161.97,1,Promising / Recent
+C00364,150,1,17.99,0,Lost / One-Time Buyers
+C00365,184,2,125.76,2,At-Risk Regulars
+C00366,80,5,124.35,2,At-Risk Regulars
+C00367,254,1,37.98,0,Lost / One-Time Buyers
+C00368,215,1,25.98,0,Lost / One-Time Buyers
+C00369,58,3,245.75,2,At-Risk Regulars
+C00370,375,6,357.6,2,At-Risk Regulars
+C00371,6,6,381.5,3,Champions
+C00372,45,4,289.55,3,Champions
+C00373,18,1,37.99,1,Promising / Recent
+C00374,151,1,53.98,0,Lost / One-Time Buyers
+C00375,259,2,153.96,2,At-Risk Regulars
+C00376,400,2,39.08,0,Lost / One-Time Buyers
+C00377,128,4,218.32,2,At-Risk Regulars
+C00378,201,1,87.97,0,Lost / One-Time Buyers
+C00379,217,2,207.94,2,At-Risk Regulars
+C00380,192,1,51.98,0,Lost / One-Time Buyers
+C00381,26,8,506.23,3,Champions
+C00382,223,2,96.37,2,At-Risk Regulars
+C00383,90,5,320.9,3,Champions
+C00384,50,3,166.96,1,Promising / Recent
+C00385,424,1,176.97,0,Lost / One-Time Buyers
+C00386,365,1,52.79,0,Lost / One-Time Buyers
+C00387,65,5,444.98,3,Champions
+C00388,139,0,0.0,-1,No Delivered Orders
+C00389,581,2,91.98,0,Lost / One-Time Buyers
+C00390,18,3,311.65,1,Promising / Recent
+C00391,25,10,613.47,3,Champions
+C00392,50,7,434.16,3,Champions
+C00393,660,1,83.37,0,Lost / One-Time Buyers
+C00394,3,9,468.58,3,Champions
+C00395,672,1,54.18,0,Lost / One-Time Buyers
+C00396,281,2,104.96,2,At-Risk Regulars
+C00397,114,1,41.99,0,Lost / One-Time Buyers
+C00398,7,1,48.38,1,Promising / Recent
+C00399,38,6,406.42,3,Champions
+C00400,66,3,90.37,1,Promising / Recent
+C00401,1,1,55.97,1,Promising / Recent
+C00402,362,1,23.19,0,Lost / One-Time Buyers
+C00403,60,2,124.45,1,Promising / Recent
+C00404,86,3,189.95,2,At-Risk Regulars
+C00405,235,1,37.98,0,Lost / One-Time Buyers
+C00406,98,6,296.31,3,Champions
+C00407,44,1,36.54,0,Lost / One-Time Buyers
+C00408,353,2,46.67,0,Lost / One-Time Buyers
+C00409,22,3,184.95,1,Promising / Recent
+C00410,285,1,161.16,0,Lost / One-Time Buyers
+C00411,257,1,40.99,0,Lost / One-Time Buyers
+C00412,423,1,80.47,0,Lost / One-Time Buyers
+C00413,393,1,123.96,0,Lost / One-Time Buyers
+C00414,159,1,16.99,0,Lost / One-Time Buyers
+C00415,611,1,134.98,0,Lost / One-Time Buyers
+C00416,491,2,192.46,2,At-Risk Regulars
+C00417,95,4,655.51,3,Champions
+C00418,143,1,147.95,0,Lost / One-Time Buyers
+C00419,138,6,488.02,3,Champions
+C00420,175,0,0.0,-1,No Delivered Orders
+C00421,9,1,91.38,1,Promising / Recent
+C00422,53,3,202.17,1,Promising / Recent
+C00423,341,1,26.99,0,Lost / One-Time Buyers
+C00424,510,4,123.85,2,At-Risk Regulars
+C00425,95,2,177.36,2,At-Risk Regulars
+C00426,226,4,296.91,2,At-Risk Regulars
+C00427,325,1,32.99,0,Lost / One-Time Buyers
+C00428,404,2,165.94,2,At-Risk Regulars
+C00429,242,3,166.85,2,At-Risk Regulars
+C00430,20,9,630.37,3,Champions
+C00431,15,2,196.95,1,Promising / Recent
+C00432,37,2,50.78,1,Promising / Recent
+C00433,15,7,615.35,3,Champions
+C00434,155,0,0.0,-1,No Delivered Orders
+C00435,29,4,248.01,3,Champions
+C00436,246,2,103.15,2,At-Risk Regulars
+C00437,252,1,65.58,0,Lost / One-Time Buyers
+C00438,49,2,173.77,1,Promising / Recent
+C00439,256,1,44.96,0,Lost / One-Time Buyers
+C00440,290,1,20.99,0,Lost / One-Time Buyers
+C00441,24,6,372.36,3,Champions
+C00442,92,3,133.17,2,At-Risk Regulars
+C00443,245,1,18.89,0,Lost / One-Time Buyers
+C00444,219,3,114.97,2,At-Risk Regulars
+C00445,577,1,63.99,0,Lost / One-Time Buyers
+C00446,461,3,126.2,2,At-Risk Regulars
+C00447,111,1,97.03,0,Lost / One-Time Buyers
+C00448,624,1,35.99,0,Lost / One-Time Buyers
+C00449,372,1,43.79,0,Lost / One-Time Buyers
+C00450,178,1,18.99,0,Lost / One-Time Buyers
+C00451,425,1,56.99,0,Lost / One-Time Buyers
+C00452,487,1,73.98,0,Lost / One-Time Buyers
+C00453,67,3,276.03,2,At-Risk Regulars
+C00454,66,2,178.45,1,Promising / Recent
+C00455,54,2,103.96,1,Promising / Recent
+C00456,105,1,150.97,1,Promising / Recent
+C00457,89,2,99.96,1,Promising / Recent
+C00458,363,5,226.22,2,At-Risk Regulars
+C00459,512,1,22.39,0,Lost / One-Time Buyers
+C00460,67,1,23.98,0,Lost / One-Time Buyers
+C00461,28,7,511.34,3,Champions
+C00462,354,1,28.79,0,Lost / One-Time Buyers
+C00463,24,4,99.36,1,Promising / Recent
+C00464,184,5,369.27,2,At-Risk Regulars
+C00465,129,0,0.0,-1,No Delivered Orders
+C00466,165,3,69.36,2,At-Risk Regulars
+C00467,136,5,259.61,2,At-Risk Regulars
+C00468,109,2,34.37,0,Lost / One-Time Buyers
+C00469,107,1,35.99,0,Lost / One-Time Buyers
+C00470,69,2,206.77,1,Promising / Recent
+C00471,188,3,153.95,2,At-Risk Regulars
+C00472,78,3,159.17,2,At-Risk Regulars
+C00473,304,3,266.74,2,At-Risk Regulars
+C00474,414,1,42.99,0,Lost / One-Time Buyers
+C00475,176,2,281.94,2,At-Risk Regulars
+C00476,206,1,32.99,0,Lost / One-Time Buyers
+C00477,583,4,289.1,2,At-Risk Regulars
+C00478,411,2,92.97,2,At-Risk Regulars
+C00479,363,4,162.83,2,At-Risk Regulars
+C00480,47,3,96.16,1,Promising / Recent
+C00481,686,1,20.24,0,Lost / One-Time Buyers
+C00482,29,2,99.96,1,Promising / Recent
+C00483,273,10,572.59,3,Champions
+C00484,357,1,28.99,0,Lost / One-Time Buyers
+C00485,423,1,72.36,0,Lost / One-Time Buyers
+C00486,671,1,37.98,0,Lost / One-Time Buyers
+C00487,246,3,147.19,2,At-Risk Regulars
+C00488,224,1,189.97,2,At-Risk Regulars
+C00489,19,5,475.8,3,Champions
+C00490,348,5,442.51,2,At-Risk Regulars
+C00491,46,4,446.69,3,Champions
+C00492,259,1,23.99,0,Lost / One-Time Buyers
+C00493,134,2,181.24,2,At-Risk Regulars
+C00494,630,1,37.99,0,Lost / One-Time Buyers
+C00495,30,3,105.96,1,Promising / Recent
+C00496,221,3,146.93,2,At-Risk Regulars
+C00497,11,2,82.98,1,Promising / Recent
+C00498,16,4,281.31,3,Champions
+C00499,141,1,61.98,0,Lost / One-Time Buyers
+C00500,151,9,516.05,3,Champions
+C00501,417,4,362.31,2,At-Risk Regulars
+C00502,74,3,268.94,2,At-Risk Regulars
+C00503,98,3,90.42,2,At-Risk Regulars
+C00504,47,2,92.58,1,Promising / Recent
+C00505,123,3,57.46,2,At-Risk Regulars
+C00506,165,2,98.92,2,At-Risk Regulars
+C00507,63,2,147.65,1,Promising / Recent
+C00508,226,5,213.78,2,At-Risk Regulars
+C00509,267,3,94.97,2,At-Risk Regulars
+C00510,40,3,140.24,1,Promising / Recent
+C00511,630,1,78.99,0,Lost / One-Time Buyers
+C00512,136,2,267.67,2,At-Risk Regulars
+C00513,28,1,119.68,1,Promising / Recent
+C00514,352,5,136.64,2,At-Risk Regulars
+C00515,40,3,348.92,3,Champions
+C00516,226,6,214.02,2,At-Risk Regulars
+C00517,94,1,81.57,0,Lost / One-Time Buyers
+C00518,35,2,192.22,1,Promising / Recent
+C00519,219,7,368.16,3,Champions
+C00520,32,9,329.57,3,Champions
+C00521,622,3,81.46,2,At-Risk Regulars
+C00522,4,0,0.0,-1,No Delivered Orders
+C00523,142,2,131.46,2,At-Risk Regulars
+C00524,260,1,86.99,0,Lost / One-Time Buyers
+C00525,471,1,27.99,0,Lost / One-Time Buyers
+C00526,155,2,101.97,2,At-Risk Regulars
+C00527,405,2,157.98,2,At-Risk Regulars
+C00528,317,1,37.98,0,Lost / One-Time Buyers
+C00529,537,1,79.98,0,Lost / One-Time Buyers
+C00530,16,8,574.95,3,Champions
+C00531,36,4,254.51,3,Champions
+C00532,275,2,87.96,2,At-Risk Regulars
+C00533,400,4,125.23,2,At-Risk Regulars
+C00534,111,0,0.0,-1,No Delivered Orders
+C00535,235,0,0.0,-1,No Delivered Orders
+C00536,225,3,200.63,2,At-Risk Regulars
+C00537,182,3,63.26,2,At-Risk Regulars
+C00538,196,2,24.98,0,Lost / One-Time Buyers
+C00539,404,2,102.97,2,At-Risk Regulars
+C00540,251,5,342.64,2,At-Risk Regulars
+C00541,378,4,166.02,2,At-Risk Regulars
+C00542,230,1,32.99,0,Lost / One-Time Buyers
+C00543,65,3,143.95,1,Promising / Recent
+C00544,16,2,107.66,1,Promising / Recent
+C00545,362,3,111.16,2,At-Risk Regulars
+C00546,389,1,44.98,0,Lost / One-Time Buyers
+C00547,55,3,95.97,1,Promising / Recent
+C00548,34,3,111.03,1,Promising / Recent
+C00549,406,0,0.0,-1,No Delivered Orders
+C00550,245,1,171.97,2,At-Risk Regulars
+C00551,220,2,116.97,2,At-Risk Regulars
+C00552,366,3,218.35,2,At-Risk Regulars
+C00553,375,1,38.97,0,Lost / One-Time Buyers
+C00554,165,3,188.95,2,At-Risk Regulars
+C00555,294,4,282.92,2,At-Risk Regulars
+C00556,357,1,6.79,0,Lost / One-Time Buyers
+C00557,218,1,29.98,0,Lost / One-Time Buyers
+C00558,58,3,292.03,2,At-Risk Regulars
+C00559,15,1,37.99,1,Promising / Recent
+C00560,265,1,132.97,0,Lost / One-Time Buyers
+C00561,109,1,46.98,0,Lost / One-Time Buyers
+C00562,17,3,236.55,1,Promising / Recent
+C00563,32,3,205.52,1,Promising / Recent
+C00564,170,2,138.15,2,At-Risk Regulars
+C00565,110,1,35.99,0,Lost / One-Time Buyers
+C00566,378,2,34.98,0,Lost / One-Time Buyers
+C00567,162,1,30.09,0,Lost / One-Time Buyers
+C00568,12,3,278.82,1,Promising / Recent
+C00569,193,2,40.98,0,Lost / One-Time Buyers
+C00570,6,0,0.0,-1,No Delivered Orders
+C00571,3,3,251.93,1,Promising / Recent
+C00572,487,1,58.57,0,Lost / One-Time Buyers
+C00573,59,2,312.94,1,Promising / Recent
+C00574,109,11,585.43,3,Champions
+C00575,80,2,54.98,1,Promising / Recent
+C00576,350,2,78.08,0,Lost / One-Time Buyers
+C00577,245,1,84.26,0,Lost / One-Time Buyers
+C00578,26,1,104.85,1,Promising / Recent
+C00579,57,5,398.89,3,Champions
+C00580,22,1,26.99,1,Promising / Recent
+C00581,11,3,120.57,1,Promising / Recent
+C00582,280,2,205.95,2,At-Risk Regulars
+C00583,50,1,115.98,1,Promising / Recent
+C00584,10,10,456.3,3,Champions
+C00585,296,1,18.99,0,Lost / One-Time Buyers
+C00586,382,0,0.0,-1,No Delivered Orders
+C00587,109,9,760.28,3,Champions
+C00588,36,2,126.57,1,Promising / Recent
+C00589,53,9,858.45,3,Champions
+C00590,457,1,83.98,0,Lost / One-Time Buyers
+C00591,33,1,20.99,0,Lost / One-Time Buyers
+C00592,41,1,33.49,0,Lost / One-Time Buyers
+C00593,51,6,347.64,3,Champions
+C00594,302,4,314.92,2,At-Risk Regulars
+C00595,72,2,146.02,1,Promising / Recent
+C00596,67,5,129.34,2,At-Risk Regulars
+C00597,357,2,24.38,0,Lost / One-Time Buyers
+C00598,2,3,126.96,1,Promising / Recent
+C00599,216,2,162.98,2,At-Risk Regulars
+C00600,646,1,55.98,0,Lost / One-Time Buyers
+C00601,213,1,18.89,0,Lost / One-Time Buyers
+C00602,404,2,84.36,0,Lost / One-Time Buyers
+C00603,530,2,173.97,2,At-Risk Regulars
+C00604,21,7,954.86,3,Champions
+C00605,165,3,118.76,2,At-Risk Regulars
+C00606,444,1,85.66,0,Lost / One-Time Buyers
+C00607,3,8,383.75,3,Champions
+C00608,39,2,47.98,1,Promising / Recent
+C00609,454,1,19.54,0,Lost / One-Time Buyers
+C00610,48,1,33.98,0,Lost / One-Time Buyers
+C00611,92,4,279.26,2,At-Risk Regulars
+C00612,5,3,151.54,1,Promising / Recent
+C00613,319,3,124.47,2,At-Risk Regulars
+C00614,60,2,140.85,1,Promising / Recent
+C00615,19,4,156.13,1,Promising / Recent
+C00616,39,3,255.95,1,Promising / Recent
+C00617,32,1,80.08,1,Promising / Recent
+C00618,54,0,0.0,-1,No Delivered Orders
+C00619,19,0,0.0,-1,No Delivered Orders
+C00620,61,0,0.0,-1,No Delivered Orders
+C00621,121,1,164.14,2,At-Risk Regulars
+C00622,369,1,100.97,0,Lost / One-Time Buyers
+C00623,170,3,90.77,2,At-Risk Regulars
+C00624,12,7,503.29,3,Champions
+C00625,419,1,103.96,0,Lost / One-Time Buyers
+C00626,206,2,44.98,0,Lost / One-Time Buyers
+C00627,11,14,1284.44,3,Champions
+C00628,182,1,14.99,0,Lost / One-Time Buyers
+C00629,46,5,211.37,3,Champions
+C00630,255,1,41.99,0,Lost / One-Time Buyers
+C00631,431,1,16.09,0,Lost / One-Time Buyers
+C00632,258,1,156.96,0,Lost / One-Time Buyers
+C00633,392,3,284.93,2,At-Risk Regulars
+C00634,38,5,412.12,3,Champions
+C00635,21,3,148.95,1,Promising / Recent
+C00636,199,3,187.22,2,At-Risk Regulars
+C00637,353,5,186.62,2,At-Risk Regulars
+C00638,183,2,74.38,0,Lost / One-Time Buyers
+C00639,557,2,86.97,0,Lost / One-Time Buyers
+C00640,140,10,744.97,3,Champions
+C00641,9,7,408.81,3,Champions
+C00642,138,3,159.44,2,At-Risk Regulars
+C00643,670,1,72.99,0,Lost / One-Time Buyers
+C00644,47,6,253.26,3,Champions
+C00645,406,5,552.04,2,At-Risk Regulars
+C00646,713,1,153.61,0,Lost / One-Time Buyers
+C00647,532,2,33.47,0,Lost / One-Time Buyers
+C00648,59,2,292.35,1,Promising / Recent
+C00649,426,2,29.23,0,Lost / One-Time Buyers
+C00650,169,5,304.69,2,At-Risk Regulars
+C00651,124,8,216.17,3,Champions
+C00652,134,0,0.0,-1,No Delivered Orders
+C00653,265,1,68.97,0,Lost / One-Time Buyers
+C00654,24,3,174.97,1,Promising / Recent
+C00655,419,1,46.98,0,Lost / One-Time Buyers
+C00656,13,13,1155.85,3,Champions
+C00657,398,0,0.0,-1,No Delivered Orders
+C00658,134,1,60.97,0,Lost / One-Time Buyers
+C00659,324,1,11.69,0,Lost / One-Time Buyers
+C00660,700,1,60.99,0,Lost / One-Time Buyers
+C00661,475,1,88.46,0,Lost / One-Time Buyers
+C00662,392,1,20.98,0,Lost / One-Time Buyers
+C00663,323,3,277.17,2,At-Risk Regulars
+C00664,51,7,556.13,3,Champions
+C00665,62,1,10.39,0,Lost / One-Time Buyers
+C00666,205,2,83.98,2,At-Risk Regulars
+C00667,256,1,20.99,0,Lost / One-Time Buyers
+C00668,52,1,61.97,1,Promising / Recent
+C00669,49,2,95.87,1,Promising / Recent
+C00670,224,2,104.98,2,At-Risk Regulars
+C00671,712,1,125.98,0,Lost / One-Time Buyers
+C00672,696,1,19.59,0,Lost / One-Time Buyers
+C00673,98,5,302.39,3,Champions
+C00674,78,1,127.48,1,Promising / Recent
+C00675,21,2,280.66,1,Promising / Recent
+C00676,57,2,136.96,1,Promising / Recent
+C00677,523,3,206.45,2,At-Risk Regulars
+C00678,16,10,634.18,3,Champions
+C00679,360,2,96.27,2,At-Risk Regulars
+C00680,5,5,201.74,3,Champions
+C00681,8,4,267.91,3,Champions
+C00682,203,3,170.94,2,At-Risk Regulars
+C00683,715,1,129.23,0,Lost / One-Time Buyers
+C00684,336,3,141.94,2,At-Risk Regulars
+C00685,335,2,70.58,0,Lost / One-Time Buyers
+C00686,19,1,346.96,1,Promising / Recent
+C00687,6,1,25.48,1,Promising / Recent
+C00688,33,4,180.35,3,Champions
+C00689,549,1,74.97,0,Lost / One-Time Buyers
+C00690,350,1,22.99,0,Lost / One-Time Buyers
+C00691,47,2,198.72,1,Promising / Recent
+C00692,31,12,515.92,3,Champions
+C00693,655,1,112.58,0,Lost / One-Time Buyers
+C00694,101,3,350.39,2,At-Risk Regulars
+C00695,254,1,103.97,0,Lost / One-Time Buyers
+C00696,262,2,166.71,2,At-Risk Regulars
+C00697,6,4,395.13,3,Champions
+C00698,312,1,26.99,0,Lost / One-Time Buyers
+C00699,53,1,145.98,1,Promising / Recent
+C00700,28,6,560.98,3,Champions
+C00701,62,1,165.45,1,Promising / Recent
+C00702,370,1,118.95,0,Lost / One-Time Buyers
+C00703,63,2,145.98,1,Promising / Recent
+C00704,232,1,30.74,0,Lost / One-Time Buyers
+C00705,391,2,362.95,2,At-Risk Regulars
+C00706,513,1,168.96,0,Lost / One-Time Buyers
+C00707,61,2,193.93,1,Promising / Recent
+C00708,172,3,188.14,2,At-Risk Regulars
+C00709,99,2,144.94,2,At-Risk Regulars
+C00710,123,5,310.9,2,At-Risk Regulars
+C00711,9,2,90.98,1,Promising / Recent
+C00712,38,6,446.24,3,Champions
+C00713,144,5,163.93,2,At-Risk Regulars
+C00714,385,1,77.99,0,Lost / One-Time Buyers
+C00715,24,11,1072.85,3,Champions
+C00716,338,2,175.37,2,At-Risk Regulars
+C00717,324,3,71.97,2,At-Risk Regulars
+C00718,18,5,315.82,3,Champions
+C00719,3,10,616.56,3,Champions
+C00720,30,9,559.07,3,Champions
+C00721,3,6,529.66,3,Champions
+C00722,145,5,121.84,2,At-Risk Regulars
+C00723,203,2,126.37,2,At-Risk Regulars
+C00724,180,3,144.37,2,At-Risk Regulars
+C00725,51,6,291.52,3,Champions
+C00726,200,1,34.39,0,Lost / One-Time Buyers
+C00727,338,2,268.71,2,At-Risk Regulars
+C00728,378,0,0.0,-1,No Delivered Orders
+C00729,396,1,34.39,0,Lost / One-Time Buyers
+C00730,401,2,129.98,2,At-Risk Regulars
+C00731,47,2,134.76,1,Promising / Recent
+C00732,152,5,327.62,2,At-Risk Regulars
+C00733,714,1,21.74,0,Lost / One-Time Buyers
+C00734,18,2,49.98,1,Promising / Recent
+C00735,177,4,174.95,2,At-Risk Regulars
+C00736,167,3,231.94,2,At-Risk Regulars
+C00737,59,4,244.22,3,Champions
+C00738,44,0,0.0,-1,No Delivered Orders
+C00739,13,1,7.99,1,Promising / Recent
+C00740,425,1,18.99,0,Lost / One-Time Buyers
+C00741,413,2,32.98,0,Lost / One-Time Buyers
+C00742,499,2,114.98,2,At-Risk Regulars
+C00743,401,5,187.3,2,At-Risk Regulars
+C00744,183,1,18.74,0,Lost / One-Time Buyers
+C00745,68,3,200.75,2,At-Risk Regulars
+C00746,49,5,652.12,3,Champions
+C00747,92,2,79.98,1,Promising / Recent
+C00748,2,2,105.22,1,Promising / Recent
+C00749,148,1,84.98,0,Lost / One-Time Buyers
+C00750,365,2,143.97,2,At-Risk Regulars
+C00751,11,4,326.4,3,Champions
+C00752,494,1,41.99,0,Lost / One-Time Buyers
+C00753,137,3,167.94,2,At-Risk Regulars
+C00754,46,9,797.39,3,Champions
+C00755,353,4,383.33,2,At-Risk Regulars
+C00756,18,5,385.1,3,Champions
+C00757,93,3,241.94,2,At-Risk Regulars
+C00758,334,1,123.26,0,Lost / One-Time Buyers
+C00759,104,6,248.31,3,Champions
+C00760,295,5,443.36,2,At-Risk Regulars
+C00761,78,2,147.97,1,Promising / Recent
+C00762,340,1,72.99,0,Lost / One-Time Buyers
+C00763,47,13,620.11,3,Champions
+C00764,315,1,42.99,0,Lost / One-Time Buyers
+C00765,97,0,0.0,-1,No Delivered Orders
+C00766,100,2,53.98,0,Lost / One-Time Buyers
+C00767,2,3,187.77,1,Promising / Recent
+C00768,38,4,124.56,1,Promising / Recent
+C00769,113,2,72.21,0,Lost / One-Time Buyers
+C00770,281,5,225.77,2,At-Risk Regulars
+C00771,258,3,166.94,2,At-Risk Regulars
+C00772,34,7,543.02,3,Champions
+C00773,56,5,226.9,3,Champions
+C00774,77,7,395.79,3,Champions
+C00775,35,1,103.99,1,Promising / Recent
+C00776,57,2,111.95,1,Promising / Recent
+C00777,411,1,16.99,0,Lost / One-Time Buyers
+C00778,526,1,56.09,0,Lost / One-Time Buyers
+C00779,222,1,80.17,0,Lost / One-Time Buyers
+C00780,266,3,271.52,2,At-Risk Regulars
+C00781,1,4,133.14,1,Promising / Recent
+C00782,457,2,88.97,0,Lost / One-Time Buyers
+C00783,62,0,0.0,-1,No Delivered Orders
+C00784,68,6,305.07,3,Champions
+C00785,60,1,60.99,0,Lost / One-Time Buyers
+C00786,110,3,140.97,2,At-Risk Regulars
+C00787,56,1,103.99,1,Promising / Recent
+C00788,97,3,107.76,2,At-Risk Regulars
+C00789,405,1,12.79,0,Lost / One-Time Buyers
+C00790,596,1,53.99,0,Lost / One-Time Buyers
+C00791,684,1,82.26,0,Lost / One-Time Buyers
+C00792,119,4,168.04,2,At-Risk Regulars
+C00793,541,0,0.0,-1,No Delivered Orders
+C00794,9,9,1000.19,3,Champions
+C00795,62,3,368.18,2,At-Risk Regulars
+C00796,376,2,90.97,2,At-Risk Regulars
+C00797,590,1,25.98,0,Lost / One-Time Buyers
+C00798,463,1,12.99,0,Lost / One-Time Buyers
+C00799,702,0,0.0,-1,No Delivered Orders
+C00800,538,2,148.97,2,At-Risk Regulars
+C00801,310,5,366.22,2,At-Risk Regulars
+C00802,275,1,41.99,0,Lost / One-Time Buyers
+C00803,640,1,66.98,0,Lost / One-Time Buyers
+C00804,50,3,162.2,1,Promising / Recent
+C00805,11,3,142.76,1,Promising / Recent
+C00806,34,1,57.38,1,Promising / Recent
+C00807,84,1,115.97,1,Promising / Recent
+C00808,4,6,566.37,3,Champions
+C00809,567,1,47.99,0,Lost / One-Time Buyers
+C00810,554,1,41.99,0,Lost / One-Time Buyers
+C00811,33,3,132.61,1,Promising / Recent
+C00812,687,1,39.99,0,Lost / One-Time Buyers
+C00813,18,2,89.72,1,Promising / Recent
+C00814,93,5,265.18,3,Champions
+C00815,85,3,425.29,2,At-Risk Regulars
+C00816,104,2,86.97,2,At-Risk Regulars
+C00817,24,2,75.76,1,Promising / Recent
+C00818,127,1,93.97,0,Lost / One-Time Buyers
+C00819,163,4,193.74,2,At-Risk Regulars
+C00820,32,3,273.45,1,Promising / Recent
+C00821,492,2,126.55,2,At-Risk Regulars
+C00822,403,1,70.51,0,Lost / One-Time Buyers
+C00823,47,0,0.0,-1,No Delivered Orders
+C00824,178,4,297.22,2,At-Risk Regulars
+C00825,68,1,102.46,1,Promising / Recent
+C00826,426,2,66.67,0,Lost / One-Time Buyers
+C00827,10,2,153.97,1,Promising / Recent
+C00828,262,4,218.38,2,At-Risk Regulars
+C00829,2,3,224.96,1,Promising / Recent
+C00830,234,2,137.97,2,At-Risk Regulars
+C00831,57,5,189.92,3,Champions
+C00832,29,1,25.99,1,Promising / Recent
+C00833,332,3,231.94,2,At-Risk Regulars
+C00834,218,4,378.6,2,At-Risk Regulars
+C00835,95,11,968.47,3,Champions
+C00836,161,3,158.97,2,At-Risk Regulars
+C00837,33,5,96.95,1,Promising / Recent
+C00838,127,2,184.96,2,At-Risk Regulars
+C00839,233,0,0.0,-1,No Delivered Orders
+C00840,30,2,58.97,1,Promising / Recent
+C00841,154,1,20.99,0,Lost / One-Time Buyers
+C00842,61,3,293.82,2,At-Risk Regulars
+C00843,60,1,106.96,1,Promising / Recent
+C00844,51,3,89.96,1,Promising / Recent
+C00845,411,0,0.0,-1,No Delivered Orders
+C00846,64,2,101.96,1,Promising / Recent
+C00847,485,2,70.77,0,Lost / One-Time Buyers
+C00848,49,5,231.14,3,Champions
+C00849,47,2,40.97,1,Promising / Recent
+C00850,4,6,522.06,3,Champions
+C00851,294,1,104.98,0,Lost / One-Time Buyers
+C00852,78,4,424.71,3,Champions
+C00853,114,7,412.62,3,Champions
+C00854,329,1,18.74,0,Lost / One-Time Buyers
+C00855,72,2,409.93,2,At-Risk Regulars
+C00856,128,1,41.98,0,Lost / One-Time Buyers
+C00857,395,1,77.99,0,Lost / One-Time Buyers
+C00858,155,2,84.26,2,At-Risk Regulars
+C00859,9,4,99.16,1,Promising / Recent
+C00860,121,2,153.38,2,At-Risk Regulars
+C00861,170,1,142.17,0,Lost / One-Time Buyers
+C00862,38,3,160.94,1,Promising / Recent
+C00863,181,1,26.98,0,Lost / One-Time Buyers
+C00864,540,2,40.57,0,Lost / One-Time Buyers
+C00865,60,4,135.45,2,At-Risk Regulars
+C00866,194,2,244.95,2,At-Risk Regulars
+C00867,262,1,118.18,0,Lost / One-Time Buyers
+C00868,122,4,152.85,2,At-Risk Regulars
+C00869,189,1,171.05,2,At-Risk Regulars
+C00870,286,3,307.35,2,At-Risk Regulars
+C00871,291,1,16.99,0,Lost / One-Time Buyers
+C00872,104,1,85.99,0,Lost / One-Time Buyers
+C00873,63,6,377.9,3,Champions
+C00874,30,1,103.35,1,Promising / Recent
+C00875,223,1,16.49,0,Lost / One-Time Buyers
+C00876,378,2,66.48,0,Lost / One-Time Buyers
+C00877,39,4,147.71,1,Promising / Recent
+C00878,55,2,156.46,1,Promising / Recent
+C00879,247,6,419.3,2,At-Risk Regulars
+C00880,425,1,59.98,0,Lost / One-Time Buyers
+C00881,169,3,94.56,2,At-Risk Regulars
+C00882,13,0,0.0,-1,No Delivered Orders
+C00883,11,4,300.03,3,Champions
+C00884,13,1,27.99,1,Promising / Recent
+C00885,378,5,410.69,2,At-Risk Regulars
+C00886,3,6,616.59,3,Champions
+C00887,21,8,206.99,3,Champions
+C00888,166,1,89.37,0,Lost / One-Time Buyers
+C00889,361,3,145.44,2,At-Risk Regulars
+C00890,401,1,68.98,0,Lost / One-Time Buyers
+C00891,299,6,540.54,2,At-Risk Regulars
+C00892,413,1,63.98,0,Lost / One-Time Buyers
+C00893,116,2,101.97,2,At-Risk Regulars
+C00894,207,1,86.99,0,Lost / One-Time Buyers
+C00895,44,11,905.1,3,Champions
+C00896,8,4,408.34,3,Champions
+C00897,32,4,158.33,1,Promising / Recent
+C00898,375,4,254.34,2,At-Risk Regulars
+C00899,311,2,177.81,2,At-Risk Regulars
+C00900,10,2,61.98,1,Promising / Recent
+C00901,258,3,231.01,2,At-Risk Regulars
+C00902,110,2,112.2,2,At-Risk Regulars
+C00903,261,2,96.47,2,At-Risk Regulars
+C00904,64,3,199.94,2,At-Risk Regulars
+C00905,134,2,117.98,2,At-Risk Regulars
+C00906,152,4,172.11,2,At-Risk Regulars
+C00907,33,7,417.35,3,Champions
+C00908,208,5,194.72,2,At-Risk Regulars
+C00909,27,2,276.96,1,Promising / Recent
+C00910,320,3,306.45,2,At-Risk Regulars
+C00911,12,4,517.33,3,Champions
+C00912,64,1,289.72,1,Promising / Recent
+C00913,297,0,0.0,-1,No Delivered Orders
+C00914,256,1,72.99,0,Lost / One-Time Buyers
+C00915,350,1,45.99,0,Lost / One-Time Buyers
+C00916,81,1,116.96,1,Promising / Recent
+C00917,279,1,15.99,0,Lost / One-Time Buyers
+C00918,176,3,134.95,2,At-Risk Regulars
+C00919,189,7,523.89,3,Champions
+C00920,48,1,27.99,0,Lost / One-Time Buyers
+C00921,342,1,63.99,0,Lost / One-Time Buyers
+C00922,33,4,136.74,1,Promising / Recent
+C00923,78,4,347.1,3,Champions
+C00924,34,3,171.81,1,Promising / Recent
+C00925,16,5,166.54,3,Champions
+C00926,126,0,0.0,-1,No Delivered Orders
+C00927,115,3,262.33,2,At-Risk Regulars
+C00928,664,1,16.99,0,Lost / One-Time Buyers
+C00929,341,3,212.96,2,At-Risk Regulars
+C00930,258,1,89.97,0,Lost / One-Time Buyers
+C00931,172,2,122.53,2,At-Risk Regulars
+C00932,89,0,0.0,-1,No Delivered Orders
+C00933,25,3,235.94,1,Promising / Recent
+C00934,303,1,55.98,0,Lost / One-Time Buyers
+C00935,184,5,359.79,2,At-Risk Regulars
+C00936,192,8,648.4,3,Champions
+C00937,110,2,133.96,2,At-Risk Regulars
+C00938,21,1,8.49,0,Lost / One-Time Buyers
+C00939,150,3,90.15,2,At-Risk Regulars
+C00940,59,1,72.99,1,Promising / Recent
+C00941,187,2,259.96,2,At-Risk Regulars
+C00942,58,1,12.99,0,Lost / One-Time Buyers
+C00943,10,8,539.52,3,Champions
+C00944,2,1,33.99,1,Promising / Recent
+C00945,629,1,190.75,2,At-Risk Regulars
+C00946,200,4,307.72,2,At-Risk Regulars
+C00947,37,3,212.13,1,Promising / Recent
+C00948,163,2,150.96,2,At-Risk Regulars
+C00949,200,6,384.4,2,At-Risk Regulars
+C00950,201,2,112.96,2,At-Risk Regulars
+C00951,397,1,23.79,0,Lost / One-Time Buyers
+C00952,38,1,39.59,1,Promising / Recent
+C00953,10,8,668.8,3,Champions
+C00954,55,2,270.95,1,Promising / Recent
+C00955,198,2,185.94,2,At-Risk Regulars
+C00956,13,1,158.97,1,Promising / Recent
+C00957,450,3,432.93,2,At-Risk Regulars
+C00958,295,1,124.98,0,Lost / One-Time Buyers
+C00959,455,1,100.98,0,Lost / One-Time Buyers
+C00960,48,6,377.1,3,Champions
+C00961,424,2,175.55,2,At-Risk Regulars
+C00962,27,4,303.13,3,Champions
+C00963,33,9,720.55,3,Champions
+C00964,35,6,614.26,3,Champions
+C00965,26,3,267.74,1,Promising / Recent
+C00966,53,1,16.79,0,Lost / One-Time Buyers
+C00967,104,4,216.54,2,At-Risk Regulars
+C00968,609,1,16.79,0,Lost / One-Time Buyers
+C00969,12,10,575.05,3,Champions
+C00970,86,2,74.96,1,Promising / Recent
+C00971,3,2,196.34,1,Promising / Recent
+C00972,42,4,278.45,3,Champions
+C00973,408,1,16.99,0,Lost / One-Time Buyers
+C00974,181,1,63.74,0,Lost / One-Time Buyers
+C00975,630,1,15.99,0,Lost / One-Time Buyers
+C00976,20,8,443.0,3,Champions
+C00977,81,2,228.19,2,At-Risk Regulars
+C00978,181,1,67.96,0,Lost / One-Time Buyers
+C00979,174,1,116.78,0,Lost / One-Time Buyers
+C00980,244,1,270.15,2,At-Risk Regulars
+C00981,87,1,214.97,1,Promising / Recent
+C00982,389,1,47.99,0,Lost / One-Time Buyers
+C00983,4,2,104.96,1,Promising / Recent
+C00984,359,3,151.03,2,At-Risk Regulars
+C00985,3,0,0.0,-1,No Delivered Orders
+C00986,242,1,75.77,0,Lost / One-Time Buyers
+C00987,22,9,592.86,3,Champions
+C00988,364,1,59.87,0,Lost / One-Time Buyers
+C00989,519,1,171.98,0,Lost / One-Time Buyers
+C00990,106,0,0.0,-1,No Delivered Orders
+C00991,338,1,60.99,0,Lost / One-Time Buyers
+C00992,54,2,259.0,1,Promising / Recent
+C00993,504,3,193.94,2,At-Risk Regulars
+C00994,33,7,472.64,3,Champions
+C00995,4,2,127.77,1,Promising / Recent
+C00996,149,3,148.69,2,At-Risk Regulars
+C00997,58,11,729.92,3,Champions
+C00998,25,6,450.92,3,Champions
+C00999,120,2,187.95,2,At-Risk Regulars
+C01000,274,1,83.28,0,Lost / One-Time Buyers
+C01001,50,3,170.36,1,Promising / Recent
+C01002,132,1,27.08,0,Lost / One-Time Buyers
+C01003,272,2,165.56,2,At-Risk Regulars
+C01004,3,3,439.92,3,Champions
+C01005,33,5,274.71,3,Champions
+C01006,53,2,410.13,1,Promising / Recent
+C01007,13,1,19.98,1,Promising / Recent
+C01008,33,3,112.46,1,Promising / Recent
+C01009,130,1,45.99,0,Lost / One-Time Buyers
+C01010,25,4,447.7,3,Champions
+C01011,12,5,222.14,3,Champions
+C01012,187,1,72.99,0,Lost / One-Time Buyers
+C01013,413,3,126.97,2,At-Risk Regulars
+C01014,470,1,39.99,0,Lost / One-Time Buyers
+C01015,146,3,112.76,2,At-Risk Regulars
+C01016,31,3,186.29,1,Promising / Recent
+C01017,719,1,38.97,0,Lost / One-Time Buyers
+C01018,30,7,468.98,3,Champions
+C01019,361,1,29.99,0,Lost / One-Time Buyers
+C01020,424,1,40.99,0,Lost / One-Time Buyers
+C01021,136,1,76.97,0,Lost / One-Time Buyers
+C01022,46,6,285.59,3,Champions
+C01023,138,10,430.66,3,Champions
+C01024,46,3,80.96,1,Promising / Recent
+C01025,24,4,80.94,1,Promising / Recent
+C01026,175,2,214.77,2,At-Risk Regulars
+C01027,106,2,221.38,2,At-Risk Regulars
+C01028,46,2,161.95,1,Promising / Recent
+C01029,15,5,274.98,3,Champions
+C01030,72,4,150.19,2,At-Risk Regulars
+C01031,119,1,69.96,0,Lost / One-Time Buyers
+C01032,61,4,307.13,3,Champions
+C01033,68,4,168.74,2,At-Risk Regulars
+C01034,588,1,24.99,0,Lost / One-Time Buyers
+C01035,730,0,0.0,-1,No Delivered Orders
+C01036,103,2,226.75,2,At-Risk Regulars
+C01037,578,1,140.17,0,Lost / One-Time Buyers
+C01038,154,3,189.25,2,At-Risk Regulars
+C01039,231,1,44.98,0,Lost / One-Time Buyers
+C01040,111,4,185.44,2,At-Risk Regulars
+C01041,55,1,20.99,0,Lost / One-Time Buyers
+C01042,55,4,112.0,1,Promising / Recent
+C01043,569,1,19.99,0,Lost / One-Time Buyers
+C01044,17,4,269.43,3,Champions
+C01045,707,1,38.98,0,Lost / One-Time Buyers
+C01046,99,4,125.56,2,At-Risk Regulars
+C01047,25,1,45.98,1,Promising / Recent
+C01048,165,1,29.98,0,Lost / One-Time Buyers
+C01049,119,1,52.19,0,Lost / One-Time Buyers
+C01050,45,0,0.0,-1,No Delivered Orders
+C01051,23,15,1156.97,3,Champions
+C01052,4,2,87.96,1,Promising / Recent
+C01053,121,10,437.1,3,Champions
+C01054,433,1,65.18,0,Lost / One-Time Buyers
+C01055,14,2,188.96,1,Promising / Recent
+C01056,379,0,0.0,-1,No Delivered Orders
+C01057,185,6,439.91,3,Champions
+C01058,166,1,78.66,0,Lost / One-Time Buyers
+C01059,150,3,142.24,2,At-Risk Regulars
+C01060,399,1,11.04,0,Lost / One-Time Buyers
+C01061,365,0,0.0,-1,No Delivered Orders
+C01062,425,3,248.68,2,At-Risk Regulars
+C01063,226,1,114.98,0,Lost / One-Time Buyers
+C01064,41,3,205.37,1,Promising / Recent
+C01065,474,2,154.47,2,At-Risk Regulars
+C01066,263,1,66.99,0,Lost / One-Time Buyers
+C01067,29,3,271.2,1,Promising / Recent
+C01068,173,3,63.47,2,At-Risk Regulars
+C01069,665,1,24.99,0,Lost / One-Time Buyers
+C01070,556,1,29.99,0,Lost / One-Time Buyers
+C01071,49,6,281.15,3,Champions
+C01072,40,2,125.96,1,Promising / Recent
+C01073,39,2,36.98,1,Promising / Recent
+C01074,509,2,155.96,2,At-Risk Regulars
+C01075,394,2,123.97,2,At-Risk Regulars
+C01076,154,2,48.98,0,Lost / One-Time Buyers
+C01077,7,5,293.5,3,Champions
+C01078,105,10,556.32,3,Champions
+C01079,154,1,33.98,0,Lost / One-Time Buyers
+C01080,49,1,68.97,1,Promising / Recent
+C01081,179,1,16.99,0,Lost / One-Time Buyers
+C01082,102,3,130.57,2,At-Risk Regulars
+C01083,341,1,85.99,0,Lost / One-Time Buyers
+C01084,23,2,108.96,1,Promising / Recent
+C01085,220,1,71.39,0,Lost / One-Time Buyers
+C01086,647,2,191.34,2,At-Risk Regulars
+C01087,163,2,123.6,2,At-Risk Regulars
+C01088,625,1,45.99,0,Lost / One-Time Buyers
+C01089,50,1,25.49,0,Lost / One-Time Buyers
+C01090,58,4,337.7,3,Champions
+C01091,11,2,64.98,1,Promising / Recent
+C01092,143,2,115.26,2,At-Risk Regulars
+C01093,229,3,217.69,2,At-Risk Regulars
+C01094,102,3,38.67,0,Lost / One-Time Buyers
+C01095,107,3,159.15,2,At-Risk Regulars
+C01096,42,12,1389.49,3,Champions
+C01097,523,0,0.0,-1,No Delivered Orders
+C01098,561,1,26.99,0,Lost / One-Time Buyers
+C01099,284,4,373.08,2,At-Risk Regulars
+C01100,668,1,26.78,0,Lost / One-Time Buyers
+C01101,6,4,210.19,3,Champions
+C01102,95,3,288.34,2,At-Risk Regulars
+C01103,116,1,116.96,0,Lost / One-Time Buyers
+C01104,33,1,83.77,1,Promising / Recent
+C01105,36,2,208.17,1,Promising / Recent
+C01106,295,3,174.75,2,At-Risk Regulars
+C01107,50,4,179.26,3,Champions
+C01108,47,5,322.32,3,Champions
+C01109,36,2,326.04,1,Promising / Recent
+C01110,614,1,39.99,0,Lost / One-Time Buyers
+C01111,90,2,214.96,2,At-Risk Regulars
+C01112,83,6,494.13,3,Champions
+C01113,128,3,169.31,2,At-Risk Regulars
+C01114,318,4,271.75,2,At-Risk Regulars
+C01115,576,1,123.98,0,Lost / One-Time Buyers
+C01116,12,2,450.11,1,Promising / Recent
+C01117,10,3,384.63,3,Champions
+C01118,452,1,45.89,0,Lost / One-Time Buyers
+C01119,427,4,156.96,2,At-Risk Regulars
+C01120,695,1,86.96,0,Lost / One-Time Buyers
+C01121,34,5,426.99,3,Champions
+C01122,667,1,46.99,0,Lost / One-Time Buyers
+C01123,151,3,232.94,2,At-Risk Regulars
+C01124,54,3,56.97,1,Promising / Recent
+C01125,307,3,306.02,2,At-Risk Regulars
+C01126,14,7,406.44,3,Champions
+C01127,58,1,27.99,0,Lost / One-Time Buyers
+C01128,414,4,185.86,2,At-Risk Regulars
+C01129,42,5,545.05,3,Champions
+C01130,249,1,18.99,0,Lost / One-Time Buyers
+C01131,188,1,72.38,0,Lost / One-Time Buyers
+C01132,244,1,14.39,0,Lost / One-Time Buyers
+C01133,244,3,239.84,2,At-Risk Regulars
+C01134,17,6,667.69,3,Champions
+C01135,434,1,43.49,0,Lost / One-Time Buyers
+C01136,57,7,568.89,3,Champions
+C01137,602,1,24.99,0,Lost / One-Time Buyers
+C01138,369,1,109.98,0,Lost / One-Time Buyers
+C01139,6,1,77.99,1,Promising / Recent
+C01140,410,1,61.88,0,Lost / One-Time Buyers
+C01141,361,0,0.0,-1,No Delivered Orders
+C01142,302,5,391.05,2,At-Risk Regulars
+C01143,269,1,72.99,0,Lost / One-Time Buyers
+C01144,10,3,106.05,1,Promising / Recent
+C01145,338,2,78.46,0,Lost / One-Time Buyers
+C01146,71,1,240.96,1,Promising / Recent
+C01147,110,1,72.99,0,Lost / One-Time Buyers
+C01148,125,1,60.99,0,Lost / One-Time Buyers
+C01149,216,3,98.76,2,At-Risk Regulars
+C01150,180,1,19.99,0,Lost / One-Time Buyers
+C01151,515,1,20.79,0,Lost / One-Time Buyers
+C01152,32,2,241.25,1,Promising / Recent
+C01153,74,1,74.19,0,Lost / One-Time Buyers
+C01154,364,6,419.27,2,At-Risk Regulars
+C01155,121,3,597.87,2,At-Risk Regulars
+C01156,112,2,26.18,0,Lost / One-Time Buyers
+C01157,702,0,0.0,-1,No Delivered Orders
+C01158,490,6,420.71,2,At-Risk Regulars
+C01159,86,5,334.63,3,Champions
+C01160,247,2,82.77,0,Lost / One-Time Buyers
+C01161,349,1,82.88,0,Lost / One-Time Buyers
+C01162,98,1,58.99,0,Lost / One-Time Buyers
+C01163,621,1,99.98,0,Lost / One-Time Buyers
+C01164,401,0,0.0,-1,No Delivered Orders
+C01165,155,4,345.37,2,At-Risk Regulars
+C01166,226,0,0.0,-1,No Delivered Orders
+C01167,168,3,65.67,2,At-Risk Regulars
+C01168,4,0,0.0,-1,No Delivered Orders
+C01169,312,1,66.97,0,Lost / One-Time Buyers
+C01170,9,3,183.23,1,Promising / Recent
+C01171,283,1,40.99,0,Lost / One-Time Buyers
+C01172,467,1,222.96,2,At-Risk Regulars
+C01173,15,8,741.08,3,Champions
+C01174,119,0,0.0,-1,No Delivered Orders
+C01175,92,4,143.44,2,At-Risk Regulars
+C01176,234,1,72.99,0,Lost / One-Time Buyers
+C01177,648,1,194.98,2,At-Risk Regulars
+C01178,238,5,177.03,2,At-Risk Regulars
+C01179,12,6,387.22,3,Champions
+C01180,195,1,25.19,0,Lost / One-Time Buyers
+C01181,166,1,20.29,0,Lost / One-Time Buyers
+C01182,330,1,110.97,0,Lost / One-Time Buyers
+C01183,24,6,345.49,3,Champions
+C01184,580,2,176.95,2,At-Risk Regulars
+C01185,16,5,197.13,3,Champions
+C01186,546,2,228.95,2,At-Risk Regulars
+C01187,538,1,7.99,0,Lost / One-Time Buyers
+C01188,1,3,119.35,1,Promising / Recent
+C01189,102,6,323.51,3,Champions
+C01190,137,4,176.41,2,At-Risk Regulars
+C01191,97,3,151.94,2,At-Risk Regulars
+C01192,40,2,124.95,1,Promising / Recent
+C01193,719,1,20.78,0,Lost / One-Time Buyers
+C01194,114,3,233.95,2,At-Risk Regulars
+C01195,333,2,89.43,2,At-Risk Regulars
+C01196,108,0,0.0,-1,No Delivered Orders
+C01197,236,1,99.98,0,Lost / One-Time Buyers
+C01198,36,3,170.14,1,Promising / Recent
+C01199,184,1,18.89,0,Lost / One-Time Buyers
+C01200,39,10,461.84,3,Champions
+C01201,3,10,663.93,3,Champions
+C01202,539,0,0.0,-1,No Delivered Orders
+C01203,204,5,384.42,2,At-Risk Regulars
+C01204,66,2,115.96,1,Promising / Recent
+C01205,463,1,105.99,0,Lost / One-Time Buyers
+C01206,170,2,38.38,0,Lost / One-Time Buyers
+C01207,122,3,342.53,2,At-Risk Regulars
+C01208,88,6,249.91,3,Champions
+C01209,4,4,240.93,3,Champions
+C01210,182,2,235.34,2,At-Risk Regulars
+C01211,117,2,69.97,0,Lost / One-Time Buyers
+C01212,139,4,274.96,2,At-Risk Regulars
+C01213,147,8,302.38,3,Champions
+C01214,176,3,117.34,2,At-Risk Regulars
+C01215,235,3,128.95,2,At-Risk Regulars
+C01216,206,4,288.55,2,At-Risk Regulars
+C01217,133,0,0.0,-1,No Delivered Orders
+C01218,144,1,24.99,0,Lost / One-Time Buyers
+C01219,216,2,167.97,2,At-Risk Regulars
+C01220,14,7,482.19,3,Champions
+C01221,654,1,39.98,0,Lost / One-Time Buyers
+C01222,418,1,11.04,0,Lost / One-Time Buyers
+C01223,374,1,157.98,0,Lost / One-Time Buyers
+C01224,69,4,251.02,3,Champions
+C01225,38,3,334.41,3,Champions
+C01226,261,1,109.95,0,Lost / One-Time Buyers
+C01227,13,13,563.14,3,Champions
+C01228,384,1,62.99,0,Lost / One-Time Buyers
+C01229,112,1,109.98,0,Lost / One-Time Buyers
+C01230,343,3,218.94,2,At-Risk Regulars
+C01231,259,1,35.99,0,Lost / One-Time Buyers
+C01232,510,3,250.95,2,At-Risk Regulars
+C01233,39,2,200.94,1,Promising / Recent
+C01234,367,1,31.98,0,Lost / One-Time Buyers
+C01235,101,4,156.11,2,At-Risk Regulars
+C01236,50,2,110.56,1,Promising / Recent
+C01237,252,0,0.0,-1,No Delivered Orders
+C01238,208,1,78.97,0,Lost / One-Time Buyers
+C01239,167,4,168.04,2,At-Risk Regulars
+C01240,35,5,324.07,3,Champions
+C01241,228,5,278.78,2,At-Risk Regulars
+C01242,204,2,122.28,2,At-Risk Regulars
+C01243,364,0,0.0,-1,No Delivered Orders
+C01244,152,1,80.96,0,Lost / One-Time Buyers
+C01245,169,3,147.7,2,At-Risk Regulars
+C01246,638,1,23.19,0,Lost / One-Time Buyers
+C01247,56,2,92.76,1,Promising / Recent
+C01248,5,3,171.46,1,Promising / Recent
+C01249,84,5,435.79,3,Champions
+C01250,3,5,459.29,3,Champions
+C01251,377,0,0.0,-1,No Delivered Orders
+C01252,11,1,54.58,1,Promising / Recent
+C01253,173,4,223.15,2,At-Risk Regulars
+C01254,105,4,293.25,2,At-Risk Regulars
+C01255,95,12,807.82,3,Champions
+C01256,474,0,0.0,-1,No Delivered Orders
+C01257,85,3,98.96,2,At-Risk Regulars
+C01258,13,2,185.95,1,Promising / Recent
+C01259,701,1,105.22,0,Lost / One-Time Buyers
+C01260,18,12,953.95,3,Champions
+C01261,483,1,28.79,0,Lost / One-Time Buyers
+C01262,23,3,180.35,1,Promising / Recent
+C01263,25,1,20.99,1,Promising / Recent
+C01264,140,4,399.21,2,At-Risk Regulars
+C01265,18,2,37.98,1,Promising / Recent
+C01266,453,1,22.99,0,Lost / One-Time Buyers
+C01267,320,3,231.94,2,At-Risk Regulars
+C01268,33,3,167.17,1,Promising / Recent
+C01269,153,1,40.99,0,Lost / One-Time Buyers
+C01270,101,4,169.37,2,At-Risk Regulars
+C01271,231,2,157.97,2,At-Risk Regulars
+C01272,99,2,125.25,2,At-Risk Regulars
+C01273,346,1,79.67,0,Lost / One-Time Buyers
+C01274,281,2,114.17,2,At-Risk Regulars
+C01275,12,5,387.93,3,Champions
+C01276,33,7,515.86,3,Champions
+C01277,70,1,12.99,0,Lost / One-Time Buyers
+C01278,672,1,41.98,0,Lost / One-Time Buyers
+C01279,397,0,0.0,-1,No Delivered Orders
+C01280,141,2,26.98,0,Lost / One-Time Buyers
+C01281,194,3,85.97,2,At-Risk Regulars
+C01282,360,3,140.96,2,At-Risk Regulars
+C01283,55,3,365.94,3,Champions
+C01284,13,6,468.0,3,Champions
+C01285,93,0,0.0,-1,No Delivered Orders
+C01286,281,0,0.0,-1,No Delivered Orders
+C01287,14,6,664.72,3,Champions
+C01288,60,4,241.53,3,Champions
+C01289,259,2,46.57,0,Lost / One-Time Buyers
+C01290,410,1,50.97,0,Lost / One-Time Buyers
+C01291,637,0,0.0,-1,No Delivered Orders
+C01292,386,2,155.77,2,At-Risk Regulars
+C01293,160,1,40.99,0,Lost / One-Time Buyers
+C01294,23,3,197.55,1,Promising / Recent
+C01295,13,4,464.11,3,Champions
+C01296,31,2,100.57,1,Promising / Recent
+C01297,723,1,132.25,0,Lost / One-Time Buyers
+C01298,311,1,39.99,0,Lost / One-Time Buyers
+C01299,18,0,0.0,-1,No Delivered Orders
+C01300,464,1,19.54,0,Lost / One-Time Buyers
+C01301,249,4,529.49,2,At-Risk Regulars
+C01302,104,1,11.99,0,Lost / One-Time Buyers
+C01303,426,1,134.97,0,Lost / One-Time Buyers
+C01304,226,1,60.96,0,Lost / One-Time Buyers
+C01305,642,2,45.48,0,Lost / One-Time Buyers
+C01306,87,4,225.68,2,At-Risk Regulars
+C01307,485,2,176.49,2,At-Risk Regulars
+C01308,161,3,61.76,2,At-Risk Regulars
+C01309,78,1,41.39,0,Lost / One-Time Buyers
+C01310,167,3,127.07,2,At-Risk Regulars
+C01311,354,2,36.08,0,Lost / One-Time Buyers
+C01312,173,2,148.95,2,At-Risk Regulars
+C01313,348,1,45.48,0,Lost / One-Time Buyers
+C01314,243,1,219.47,2,At-Risk Regulars
+C01315,25,6,540.99,3,Champions
+C01316,52,1,72.99,1,Promising / Recent
+C01317,40,4,430.92,3,Champions
+C01318,35,6,405.69,3,Champions
+C01319,228,1,318.96,2,At-Risk Regulars
+C01320,45,5,276.54,3,Champions
+C01321,473,1,12.99,0,Lost / One-Time Buyers
+C01322,685,1,23.99,0,Lost / One-Time Buyers
+C01323,163,5,201.72,2,At-Risk Regulars
+C01324,19,9,824.59,3,Champions
+C01325,225,2,293.56,2,At-Risk Regulars
+C01326,702,1,43.19,0,Lost / One-Time Buyers
+C01327,18,2,177.96,1,Promising / Recent
+C01328,27,3,117.97,1,Promising / Recent
+C01329,64,6,521.0,3,Champions
+C01330,41,1,80.53,1,Promising / Recent
+C01331,319,2,314.69,2,At-Risk Regulars
+C01332,27,3,141.45,1,Promising / Recent
+C01333,163,2,93.36,2,At-Risk Regulars
+C01334,61,3,190.44,2,At-Risk Regulars
+C01335,487,1,53.09,0,Lost / One-Time Buyers
+C01336,33,2,148.86,1,Promising / Recent
+C01337,606,2,275.95,2,At-Risk Regulars
+C01338,31,3,246.23,1,Promising / Recent
+C01339,13,4,281.53,3,Champions
+C01340,77,4,147.93,2,At-Risk Regulars
+C01341,35,11,691.84,3,Champions
+C01342,64,1,27.99,0,Lost / One-Time Buyers
+C01343,96,3,347.8,2,At-Risk Regulars
+C01344,478,1,9.99,0,Lost / One-Time Buyers
+C01345,206,2,302.73,2,At-Risk Regulars
+C01346,73,3,178.93,2,At-Risk Regulars
+C01347,406,2,382.18,2,At-Risk Regulars
+C01348,468,1,32.99,0,Lost / One-Time Buyers
+C01349,24,11,835.53,3,Champions
+C01350,559,1,39.98,0,Lost / One-Time Buyers
+C01351,5,6,164.04,3,Champions
+C01352,144,1,67.98,0,Lost / One-Time Buyers
+C01353,588,1,156.94,0,Lost / One-Time Buyers
+C01354,318,1,85.99,0,Lost / One-Time Buyers
+C01355,114,4,213.28,2,At-Risk Regulars
+C01356,305,1,251.16,2,At-Risk Regulars
+C01357,8,1,94.98,1,Promising / Recent
+C01358,61,6,153.03,3,Champions
+C01359,24,4,415.05,3,Champions
+C01360,162,4,101.45,2,At-Risk Regulars
+C01361,186,1,119.97,0,Lost / One-Time Buyers
+C01362,351,1,104.07,0,Lost / One-Time Buyers
+C01363,363,1,86.38,0,Lost / One-Time Buyers
+C01364,106,4,456.17,3,Champions
+C01365,63,4,212.93,2,At-Risk Regulars
+C01366,238,5,505.88,2,At-Risk Regulars
+C01367,31,6,557.77,3,Champions
+C01368,18,2,109.58,1,Promising / Recent
+C01369,36,7,460.69,3,Champions
+C01370,414,3,152.97,2,At-Risk Regulars
+C01371,561,1,138.98,0,Lost / One-Time Buyers
+C01372,537,1,46.38,0,Lost / One-Time Buyers
+C01373,22,2,122.02,1,Promising / Recent
+C01374,726,1,17.98,0,Lost / One-Time Buyers
+C01375,406,1,85.99,0,Lost / One-Time Buyers
+C01376,35,2,62.76,1,Promising / Recent
+C01377,148,3,177.16,2,At-Risk Regulars
+C01378,39,2,129.75,1,Promising / Recent
+C01379,243,2,160.46,2,At-Risk Regulars
+C01380,64,1,177.93,1,Promising / Recent
+C01381,35,5,364.46,3,Champions
+C01382,27,2,179.93,1,Promising / Recent
+C01383,72,1,170.87,1,Promising / Recent
+C01384,168,1,76.23,0,Lost / One-Time Buyers
+C01385,202,1,84.97,0,Lost / One-Time Buyers
+C01386,50,6,319.9,3,Champions
+C01387,18,1,66.47,1,Promising / Recent
+C01388,95,1,237.96,2,At-Risk Regulars
+C01389,9,3,120.96,1,Promising / Recent
+C01390,79,5,445.33,3,Champions
+C01391,282,4,205.97,2,At-Risk Regulars
+C01392,141,3,272.31,2,At-Risk Regulars
+C01393,64,2,79.97,1,Promising / Recent
+C01394,234,3,85.2,2,At-Risk Regulars
+C01395,96,2,138.97,2,At-Risk Regulars
+C01396,152,1,16.99,0,Lost / One-Time Buyers
+C01397,13,2,54.97,1,Promising / Recent
+C01398,2,2,317.94,1,Promising / Recent
+C01399,34,2,144.77,1,Promising / Recent
+C01400,59,13,665.97,3,Champions
+C01401,486,1,56.99,0,Lost / One-Time Buyers
+C01402,41,1,65.99,1,Promising / Recent
+C01403,83,1,21.59,0,Lost / One-Time Buyers
+C01404,28,9,476.67,3,Champions
+C01405,124,1,58.39,0,Lost / One-Time Buyers
+C01406,311,2,174.95,2,At-Risk Regulars
+C01407,638,0,0.0,-1,No Delivered Orders
+C01408,61,4,198.85,2,At-Risk Regulars
+C01409,17,2,119.75,1,Promising / Recent
+C01410,274,2,96.72,2,At-Risk Regulars
+C01411,21,7,447.7,3,Champions
+C01412,15,2,45.37,1,Promising / Recent
+C01413,65,5,313.83,3,Champions
+C01414,257,1,22.99,0,Lost / One-Time Buyers
+C01415,415,2,153.95,2,At-Risk Regulars
+C01416,452,1,78.97,0,Lost / One-Time Buyers
+C01417,41,6,319.88,3,Champions
+C01418,132,2,142.55,2,At-Risk Regulars
+C01419,210,1,57.99,0,Lost / One-Time Buyers
+C01420,346,1,35.69,0,Lost / One-Time Buyers
+C01421,32,4,140.55,1,Promising / Recent
+C01422,470,1,106.96,0,Lost / One-Time Buyers
+C01423,41,1,86.99,1,Promising / Recent
+C01424,119,2,221.95,2,At-Risk Regulars
+C01425,26,2,114.47,1,Promising / Recent
+C01426,288,0,0.0,-1,No Delivered Orders
+C01427,36,3,52.87,1,Promising / Recent
+C01428,308,1,16.49,0,Lost / One-Time Buyers
+C01429,396,2,184.4,2,At-Risk Regulars
+C01430,111,1,61.98,0,Lost / One-Time Buyers
+C01431,449,2,174.85,2,At-Risk Regulars
+C01432,144,5,215.02,2,At-Risk Regulars
+C01433,64,2,203.37,1,Promising / Recent
+C01434,182,2,261.92,2,At-Risk Regulars
+C01435,292,3,92.97,2,At-Risk Regulars
+C01436,290,1,53.98,0,Lost / One-Time Buyers
+C01437,377,0,0.0,-1,No Delivered Orders
+C01438,9,8,312.58,3,Champions
+C01439,199,1,82.98,0,Lost / One-Time Buyers
+C01440,40,4,347.04,3,Champions
+C01441,369,5,413.06,2,At-Risk Regulars
+C01442,23,2,92.95,1,Promising / Recent
+C01443,147,2,77.68,0,Lost / One-Time Buyers
+C01444,104,6,375.44,3,Champions
+C01445,38,9,640.29,3,Champions
+C01446,204,1,172.96,2,At-Risk Regulars
+C01447,239,2,181.94,2,At-Risk Regulars
+C01448,76,3,109.16,2,At-Risk Regulars
+C01449,340,1,47.98,0,Lost / One-Time Buyers
+C01450,409,2,83.97,0,Lost / One-Time Buyers
+C01451,258,1,7.99,0,Lost / One-Time Buyers
+C01452,155,1,15.99,0,Lost / One-Time Buyers
+C01453,185,1,113.98,0,Lost / One-Time Buyers
+C01454,95,2,371.66,2,At-Risk Regulars
+C01455,419,1,42.99,0,Lost / One-Time Buyers
+C01456,166,3,282.43,2,At-Risk Regulars
+C01457,140,2,58.98,0,Lost / One-Time Buyers
+C01458,161,2,131.94,2,At-Risk Regulars
+C01459,26,5,239.41,3,Champions
+C01460,33,6,556.27,3,Champions
+C01461,430,1,77.97,0,Lost / One-Time Buyers
+C01462,310,1,94.96,0,Lost / One-Time Buyers
+C01463,649,0,0.0,-1,No Delivered Orders
+C01464,59,5,349.77,3,Champions
+C01465,31,2,185.15,1,Promising / Recent
+C01466,99,3,118.97,2,At-Risk Regulars
+C01467,254,4,287.33,2,At-Risk Regulars
+C01468,31,13,761.0,3,Champions
+C01469,27,0,0.0,-1,No Delivered Orders
+C01470,69,1,130.48,1,Promising / Recent
+C01471,54,8,698.07,3,Champions
+C01472,78,1,61.68,0,Lost / One-Time Buyers
+C01473,25,2,237.15,1,Promising / Recent
+C01474,117,5,577.5,3,Champions
+C01475,251,2,106.17,2,At-Risk Regulars
+C01476,222,2,135.96,2,At-Risk Regulars
+C01477,621,0,0.0,-1,No Delivered Orders
+C01478,467,2,200.51,2,At-Risk Regulars
+C01479,115,4,159.55,2,At-Risk Regulars
+C01480,40,5,170.92,3,Champions
+C01481,319,1,26.99,0,Lost / One-Time Buyers
+C01482,46,1,114.98,1,Promising / Recent
+C01483,262,3,122.75,2,At-Risk Regulars
+C01484,83,0,0.0,-1,No Delivered Orders
+C01485,33,3,224.23,1,Promising / Recent
+C01486,141,1,80.98,0,Lost / One-Time Buyers
+C01487,35,6,218.05,3,Champions
+C01488,179,0,0.0,-1,No Delivered Orders
+C01489,17,2,137.95,1,Promising / Recent
+C01490,32,3,260.13,1,Promising / Recent
+C01491,624,2,99.97,2,At-Risk Regulars
+C01492,498,1,36.99,0,Lost / One-Time Buyers
+C01493,78,1,20.99,0,Lost / One-Time Buyers
+C01494,313,3,188.44,2,At-Risk Regulars
+C01495,275,1,41.58,0,Lost / One-Time Buyers
+C01496,14,2,77.46,1,Promising / Recent
+C01497,40,1,19.99,0,Lost / One-Time Buyers
+C01498,26,7,403.48,3,Champions
+C01499,91,8,380.13,3,Champions
+C01500,58,1,35.99,0,Lost / One-Time Buyers
+C01501,80,6,481.58,3,Champions
+C01502,35,3,124.34,1,Promising / Recent
+C01503,184,3,103.95,2,At-Risk Regulars
+C01504,121,2,275.46,2,At-Risk Regulars
+C01505,43,1,28.99,0,Lost / One-Time Buyers
+C01506,341,1,137.58,0,Lost / One-Time Buyers
+C01507,254,5,318.92,2,At-Risk Regulars
+C01508,37,4,249.83,3,Champions
+C01509,340,1,19.99,0,Lost / One-Time Buyers
+C01510,160,3,203.75,2,At-Risk Regulars
+C01511,77,1,19.99,0,Lost / One-Time Buyers
+C01512,47,5,272.86,3,Champions
+C01513,392,2,176.97,2,At-Risk Regulars
+C01514,395,1,39.99,0,Lost / One-Time Buyers
+C01515,86,4,151.94,2,At-Risk Regulars
+C01516,166,1,10.49,0,Lost / One-Time Buyers
+C01517,265,3,165.43,2,At-Risk Regulars
+C01518,51,1,170.75,1,Promising / Recent
+C01519,56,4,380.92,3,Champions
+C01520,114,2,245.79,2,At-Risk Regulars
+C01521,21,4,260.64,3,Champions
+C01522,216,0,0.0,-1,No Delivered Orders
+C01523,100,4,381.55,2,At-Risk Regulars
+C01524,262,3,279.77,2,At-Risk Regulars
+C01525,24,7,375.71,3,Champions
+C01526,603,0,0.0,-1,No Delivered Orders
+C01527,225,2,102.98,2,At-Risk Regulars
+C01528,103,4,203.43,2,At-Risk Regulars
+C01529,99,3,98.97,2,At-Risk Regulars
+C01530,389,1,85.78,0,Lost / One-Time Buyers
+C01531,355,2,126.15,2,At-Risk Regulars
+C01532,171,1,33.59,0,Lost / One-Time Buyers
+C01533,82,1,169.26,1,Promising / Recent
+C01534,403,1,131.15,0,Lost / One-Time Buyers
+C01535,367,1,171.98,0,Lost / One-Time Buyers
+C01536,67,3,141.96,2,At-Risk Regulars
+C01537,35,4,147.74,1,Promising / Recent
+C01538,276,4,557.25,2,At-Risk Regulars
+C01539,63,1,77.99,1,Promising / Recent
+C01540,44,5,389.99,3,Champions
+C01541,214,1,16.99,0,Lost / One-Time Buyers
+C01542,42,4,330.37,3,Champions
+C01543,37,5,381.5,3,Champions
+C01544,110,2,134.17,2,At-Risk Regulars
+C01545,205,4,260.0,2,At-Risk Regulars
+C01546,156,4,156.18,2,At-Risk Regulars
+C01547,345,2,232.96,2,At-Risk Regulars
+C01548,31,6,321.72,3,Champions
+C01549,25,4,299.22,3,Champions
+C01550,34,3,114.98,1,Promising / Recent
+C01551,66,1,55.03,0,Lost / One-Time Buyers
+C01552,62,1,20.99,0,Lost / One-Time Buyers
+C01553,169,1,57.58,0,Lost / One-Time Buyers
+C01554,191,1,68.98,0,Lost / One-Time Buyers
+C01555,125,4,277.4,2,At-Risk Regulars
+C01556,2,1,173.72,1,Promising / Recent
+C01557,168,3,131.36,2,At-Risk Regulars
+C01558,165,2,114.35,2,At-Risk Regulars
+C01559,49,5,230.92,3,Champions
+C01560,117,2,69.86,0,Lost / One-Time Buyers
+C01561,31,5,182.43,3,Champions
+C01562,35,2,43.38,1,Promising / Recent
+C01563,284,2,84.36,0,Lost / One-Time Buyers
+C01564,430,0,0.0,-1,No Delivered Orders
+C01565,77,4,187.94,2,At-Risk Regulars
+C01566,243,1,25.49,0,Lost / One-Time Buyers
+C01567,75,3,394.41,2,At-Risk Regulars
+C01568,147,1,98.67,0,Lost / One-Time Buyers
+C01569,9,3,118.8,1,Promising / Recent
+C01570,454,3,107.95,2,At-Risk Regulars
+C01571,50,3,200.2,1,Promising / Recent
+C01572,1,4,400.64,3,Champions
+C01573,226,4,232.7,2,At-Risk Regulars
+C01574,66,1,32.29,0,Lost / One-Time Buyers
+C01575,496,1,58.99,0,Lost / One-Time Buyers
+C01576,143,1,61.18,0,Lost / One-Time Buyers
+C01577,364,3,262.14,2,At-Risk Regulars
+C01578,36,4,226.56,3,Champions
+C01579,387,1,8.09,0,Lost / One-Time Buyers
+C01580,279,1,34.84,0,Lost / One-Time Buyers
+C01581,4,2,85.73,1,Promising / Recent
+C01582,27,9,540.98,3,Champions
+C01583,38,7,445.38,3,Champions
+C01584,200,1,161.94,0,Lost / One-Time Buyers
+C01585,476,0,0.0,-1,No Delivered Orders
+C01586,154,5,180.03,2,At-Risk Regulars
+C01587,170,1,17.84,0,Lost / One-Time Buyers
+C01588,7,2,228.93,1,Promising / Recent
+C01589,60,3,118.95,1,Promising / Recent
+C01590,245,1,74.98,0,Lost / One-Time Buyers
+C01591,51,6,323.94,3,Champions
+C01592,444,1,41.99,0,Lost / One-Time Buyers
+C01593,273,1,45.99,0,Lost / One-Time Buyers
+C01594,529,1,12.99,0,Lost / One-Time Buyers
+C01595,158,5,373.51,2,At-Risk Regulars
+C01596,131,2,278.55,2,At-Risk Regulars
+C01597,251,1,26.99,0,Lost / One-Time Buyers
+C01598,512,3,243.34,2,At-Risk Regulars
+C01599,32,2,312.84,1,Promising / Recent
+C01600,32,7,558.28,3,Champions
+C01601,56,4,194.02,3,Champions
+C01602,216,1,128.3,0,Lost / One-Time Buyers
+C01603,213,2,141.71,2,At-Risk Regulars
+C01604,10,3,186.64,1,Promising / Recent
+C01605,272,1,43.49,0,Lost / One-Time Buyers
+C01606,729,0,0.0,-1,No Delivered Orders
+C01607,48,4,373.53,3,Champions
+C01608,258,1,12.99,0,Lost / One-Time Buyers
+C01609,34,1,35.37,1,Promising / Recent
+C01610,157,1,87.98,0,Lost / One-Time Buyers
+C01611,312,4,432.59,2,At-Risk Regulars
+C01612,29,4,281.35,3,Champions
+C01613,209,1,22.99,0,Lost / One-Time Buyers
+C01614,420,3,94.47,2,At-Risk Regulars
+C01615,20,1,91.97,1,Promising / Recent
+C01616,165,2,48.98,0,Lost / One-Time Buyers
+C01617,36,1,181.05,1,Promising / Recent
+C01618,60,5,339.91,3,Champions
+C01619,274,1,99.06,0,Lost / One-Time Buyers
+C01620,71,1,80.27,1,Promising / Recent
+C01621,316,1,99.07,0,Lost / One-Time Buyers
+C01622,37,5,370.3,3,Champions
+C01623,53,2,73.56,1,Promising / Recent
+C01624,44,2,75.76,1,Promising / Recent
+C01625,40,4,173.48,3,Champions
+C01626,400,2,98.77,2,At-Risk Regulars
+C01627,205,1,108.96,0,Lost / One-Time Buyers
+C01628,24,9,826.37,3,Champions
+C01629,23,5,339.12,3,Champions
+C01630,117,2,62.87,0,Lost / One-Time Buyers
+C01631,53,1,13.99,0,Lost / One-Time Buyers
+C01632,173,1,93.16,0,Lost / One-Time Buyers
+C01633,58,4,257.98,3,Champions
+C01634,177,2,98.98,2,At-Risk Regulars
+C01635,52,2,109.98,1,Promising / Recent
+C01636,336,2,142.21,2,At-Risk Regulars
+C01637,462,1,53.98,0,Lost / One-Time Buyers
+C01638,1,5,155.55,3,Champions
+C01639,26,5,179.14,3,Champions
+C01640,38,6,512.46,3,Champions
+C01641,520,0,0.0,-1,No Delivered Orders
+C01642,252,1,19.54,0,Lost / One-Time Buyers
+C01643,64,2,181.54,1,Promising / Recent
+C01644,258,0,0.0,-1,No Delivered Orders
+C01645,211,6,334.82,2,At-Risk Regulars
+C01646,267,0,0.0,-1,No Delivered Orders
+C01647,102,2,66.15,0,Lost / One-Time Buyers
+C01648,411,0,0.0,-1,No Delivered Orders
+C01649,363,1,26.98,0,Lost / One-Time Buyers
+C01650,161,1,79.98,0,Lost / One-Time Buyers
+C01651,105,3,100.96,2,At-Risk Regulars
+C01652,177,2,104.77,2,At-Risk Regulars
+C01653,362,2,236.06,2,At-Risk Regulars
+C01654,85,3,188.75,2,At-Risk Regulars
+C01655,490,1,42.99,0,Lost / One-Time Buyers
+C01656,85,5,327.82,3,Champions
+C01657,25,4,219.08,3,Champions
+C01658,374,1,120.98,0,Lost / One-Time Buyers
+C01659,15,8,512.69,3,Champions
+C01660,709,1,66.99,0,Lost / One-Time Buyers
+C01661,47,6,418.4,3,Champions
+C01662,23,3,236.62,1,Promising / Recent
+C01663,155,3,240.45,2,At-Risk Regulars
+C01664,12,2,46.98,1,Promising / Recent
+C01665,287,2,90.96,2,At-Risk Regulars
+C01666,265,1,149.97,0,Lost / One-Time Buyers
+C01667,17,2,229.36,1,Promising / Recent
+C01668,300,1,24.99,0,Lost / One-Time Buyers
+C01669,26,1,90.98,1,Promising / Recent
+C01670,141,4,321.1,2,At-Risk Regulars
+C01671,526,1,119.47,0,Lost / One-Time Buyers
+C01672,43,1,85.48,1,Promising / Recent
+C01673,190,7,430.48,3,Champions
+C01674,439,1,74.99,0,Lost / One-Time Buyers
+C01675,301,3,125.95,2,At-Risk Regulars
+C01676,51,0,0.0,-1,No Delivered Orders
+C01677,78,4,434.28,3,Champions
+C01678,112,2,118.97,2,At-Risk Regulars
+C01679,696,1,19.99,0,Lost / One-Time Buyers
+C01680,478,1,121.96,0,Lost / One-Time Buyers
+C01681,121,1,33.48,0,Lost / One-Time Buyers
+C01682,382,1,74.99,0,Lost / One-Time Buyers
+C01683,4,7,428.58,3,Champions
+C01684,206,1,8.99,0,Lost / One-Time Buyers
+C01685,14,4,299.02,3,Champions
+C01686,34,7,787.52,3,Champions
+C01687,722,1,29.49,0,Lost / One-Time Buyers
+C01688,136,2,145.36,2,At-Risk Regulars
+C01689,63,2,195.97,1,Promising / Recent
+C01690,431,2,60.98,0,Lost / One-Time Buyers
+C01691,76,1,81.98,0,Lost / One-Time Buyers
+C01692,191,3,211.05,2,At-Risk Regulars
+C01693,465,1,74.99,0,Lost / One-Time Buyers
+C01694,111,3,148.64,2,At-Risk Regulars
+C01695,127,2,63.98,0,Lost / One-Time Buyers
+C01696,134,1,36.99,0,Lost / One-Time Buyers
+C01697,191,1,45.99,0,Lost / One-Time Buyers
+C01698,50,6,376.89,3,Champions
+C01699,223,1,23.99,0,Lost / One-Time Buyers
+C01700,78,3,179.95,2,At-Risk Regulars
+C01701,46,1,20.24,0,Lost / One-Time Buyers
+C01702,609,1,42.99,0,Lost / One-Time Buyers
+C01703,42,8,445.18,3,Champions
+C01704,168,2,163.06,2,At-Risk Regulars
+C01705,289,0,0.0,-1,No Delivered Orders
+C01706,40,3,198.95,1,Promising / Recent
+C01707,73,3,197.75,2,At-Risk Regulars
+C01708,61,7,423.9,3,Champions
+C01709,39,4,122.65,1,Promising / Recent
+C01710,381,2,36.98,0,Lost / One-Time Buyers
+C01711,37,1,41.99,1,Promising / Recent
+C01712,125,3,134.86,2,At-Risk Regulars
+C01713,176,2,20.48,0,Lost / One-Time Buyers
+C01714,167,1,10.39,0,Lost / One-Time Buyers
+C01715,705,1,41.98,0,Lost / One-Time Buyers
+C01716,271,1,43.79,0,Lost / One-Time Buyers
+C01717,141,1,55.28,0,Lost / One-Time Buyers
+C01718,16,2,198.69,1,Promising / Recent
+C01719,85,1,134.97,1,Promising / Recent
+C01720,88,2,66.37,1,Promising / Recent
+C01721,320,1,33.99,0,Lost / One-Time Buyers
+C01722,52,1,18.19,0,Lost / One-Time Buyers
+C01723,15,8,588.47,3,Champions
+C01724,53,6,276.36,3,Champions
+C01725,203,4,223.82,2,At-Risk Regulars
+C01726,8,4,144.94,1,Promising / Recent
+C01727,100,3,120.24,2,At-Risk Regulars
+C01728,51,0,0.0,-1,No Delivered Orders
+C01729,110,4,275.51,2,At-Risk Regulars
+C01730,34,1,74.52,1,Promising / Recent
+C01731,23,7,611.87,3,Champions
+C01732,334,2,91.98,2,At-Risk Regulars
+C01733,410,1,64.98,0,Lost / One-Time Buyers
+C01734,448,4,211.31,2,At-Risk Regulars
+C01735,129,5,354.88,3,Champions
+C01736,242,2,69.37,0,Lost / One-Time Buyers
+C01737,266,2,70.77,0,Lost / One-Time Buyers
+C01738,54,5,486.88,3,Champions
+C01739,704,1,121.48,0,Lost / One-Time Buyers
+C01740,66,5,463.36,3,Champions
+C01741,65,5,360.89,3,Champions
+C01742,131,4,518.8,2,At-Risk Regulars
+C01743,61,3,116.2,1,Promising / Recent
+C01744,166,3,95.56,2,At-Risk Regulars
+C01745,218,6,457.8,3,Champions
+C01746,196,0,0.0,-1,No Delivered Orders
+C01747,199,2,217.96,2,At-Risk Regulars
+C01748,33,3,149.97,1,Promising / Recent
+C01749,362,3,270.94,2,At-Risk Regulars
+C01750,361,2,130.41,2,At-Risk Regulars
+C01751,155,3,207.56,2,At-Risk Regulars
+C01752,647,1,37.99,0,Lost / One-Time Buyers
+C01753,46,6,397.38,3,Champions
+C01754,38,1,212.21,1,Promising / Recent
+C01755,368,1,17.99,0,Lost / One-Time Buyers
+C01756,363,1,86.28,0,Lost / One-Time Buyers
+C01757,5,9,451.82,3,Champions
+C01758,229,1,110.98,0,Lost / One-Time Buyers
+C01759,32,1,14.38,0,Lost / One-Time Buyers
+C01760,174,3,95.06,2,At-Risk Regulars
+C01761,416,0,0.0,-1,No Delivered Orders
+C01762,250,3,77.97,2,At-Risk Regulars
+C01763,85,2,164.26,2,At-Risk Regulars
+C01764,46,1,93.99,1,Promising / Recent
+C01765,72,0,0.0,-1,No Delivered Orders
+C01766,16,1,161.97,1,Promising / Recent
+C01767,601,1,59.58,0,Lost / One-Time Buyers
+C01768,13,5,313.19,3,Champions
+C01769,602,2,122.73,2,At-Risk Regulars
+C01770,100,6,255.3,3,Champions
+C01771,79,1,56.99,0,Lost / One-Time Buyers
+C01772,78,3,143.57,2,At-Risk Regulars
+C01773,228,0,0.0,-1,No Delivered Orders
+C01774,419,1,71.99,0,Lost / One-Time Buyers
+C01775,80,1,60.99,0,Lost / One-Time Buyers
+C01776,17,2,102.57,1,Promising / Recent
+C01777,164,5,289.21,2,At-Risk Regulars
+C01778,112,6,548.94,3,Champions
+C01779,21,6,305.11,3,Champions
+C01780,396,0,0.0,-1,No Delivered Orders
+C01781,167,5,406.92,2,At-Risk Regulars
+C01782,5,2,121.16,1,Promising / Recent
+C01783,37,3,150.87,1,Promising / Recent
+C01784,295,4,277.93,2,At-Risk Regulars
+C01785,405,1,37.98,0,Lost / One-Time Buyers
+C01786,118,5,205.42,2,At-Risk Regulars
+C01787,286,1,26.99,0,Lost / One-Time Buyers
+C01788,22,4,287.94,3,Champions
+C01789,100,6,463.89,3,Champions
+C01790,78,4,166.73,2,At-Risk Regulars
+C01791,9,9,794.02,3,Champions
+C01792,29,9,853.8,3,Champions
+C01793,4,3,265.43,1,Promising / Recent
+C01794,24,9,744.38,3,Champions
+C01795,145,5,260.29,2,At-Risk Regulars
+C01796,16,6,376.9,3,Champions
+C01797,717,1,93.58,0,Lost / One-Time Buyers
+C01798,318,4,274.64,2,At-Risk Regulars
+C01799,27,1,127.78,1,Promising / Recent
+C01800,180,4,201.52,2,At-Risk Regulars
+C01801,20,3,102.93,1,Promising / Recent
+C01802,233,1,61.98,0,Lost / One-Time Buyers
+C01803,307,2,161.16,2,At-Risk Regulars
+C01804,76,2,121.7,1,Promising / Recent
+C01805,50,1,7.99,0,Lost / One-Time Buyers
+C01806,467,1,175.45,0,Lost / One-Time Buyers
+C01807,241,1,31.99,0,Lost / One-Time Buyers
+C01808,677,2,104.96,2,At-Risk Regulars
+C01809,577,0,0.0,-1,No Delivered Orders
+C01810,118,3,452.91,2,At-Risk Regulars
+C01811,66,3,197.24,2,At-Risk Regulars
+C01812,104,2,68.96,0,Lost / One-Time Buyers
+C01813,55,2,106.96,1,Promising / Recent
+C01814,277,3,206.45,2,At-Risk Regulars
+C01815,41,5,201.45,3,Champions
+C01816,10,4,480.39,3,Champions
+C01817,98,4,272.65,2,At-Risk Regulars
+C01818,209,8,477.97,3,Champions
+C01819,588,1,53.98,0,Lost / One-Time Buyers
+C01820,660,1,12.99,0,Lost / One-Time Buyers
+C01821,66,2,70.73,1,Promising / Recent
+C01822,668,1,16.99,0,Lost / One-Time Buyers
+C01823,185,1,41.99,0,Lost / One-Time Buyers
+C01824,73,2,144.45,1,Promising / Recent
+C01825,171,1,57.99,0,Lost / One-Time Buyers
+C01826,511,1,123.98,0,Lost / One-Time Buyers
+C01827,473,3,92.96,2,At-Risk Regulars
+C01828,401,4,88.35,2,At-Risk Regulars
+C01829,19,4,155.25,1,Promising / Recent
+C01830,32,4,159.13,1,Promising / Recent
+C01831,33,3,192.44,1,Promising / Recent
+C01832,177,2,99.76,2,At-Risk Regulars
+C01833,83,1,23.99,0,Lost / One-Time Buyers
+C01834,155,4,143.15,2,At-Risk Regulars
+C01835,361,1,45.58,0,Lost / One-Time Buyers
+C01836,430,1,11.99,0,Lost / One-Time Buyers
+C01837,24,8,535.55,3,Champions
+C01838,560,0,0.0,-1,No Delivered Orders
+C01839,163,0,0.0,-1,No Delivered Orders
+C01840,589,1,72.99,0,Lost / One-Time Buyers
+C01841,379,1,56.97,0,Lost / One-Time Buyers
+C01842,505,1,66.98,0,Lost / One-Time Buyers
+C01843,40,2,95.95,1,Promising / Recent
+C01844,120,6,513.82,3,Champions
+C01845,55,1,163.97,1,Promising / Recent
+C01846,43,6,415.49,3,Champions
+C01847,35,2,70.18,1,Promising / Recent
+C01848,37,3,247.14,1,Promising / Recent
+C01849,107,2,212.95,2,At-Risk Regulars
+C01850,206,4,504.9,2,At-Risk Regulars
+C01851,167,2,189.37,2,At-Risk Regulars
+C01852,246,0,0.0,-1,No Delivered Orders
+C01853,21,1,120.98,1,Promising / Recent
+C01854,423,1,39.99,0,Lost / One-Time Buyers
+C01855,9,1,42.99,1,Promising / Recent
+C01856,77,5,403.12,3,Champions
+C01857,13,5,308.93,3,Champions
+C01858,149,4,152.14,2,At-Risk Regulars
+C01859,23,5,238.37,3,Champions
+C01860,32,3,197.05,1,Promising / Recent
+C01861,280,1,277.95,2,At-Risk Regulars
+C01862,64,6,564.88,3,Champions
+C01863,95,2,124.97,2,At-Risk Regulars
+C01864,410,6,260.67,2,At-Risk Regulars
+C01865,5,9,800.58,3,Champions
+C01866,146,3,77.57,2,At-Risk Regulars
+C01867,533,0,0.0,-1,No Delivered Orders
+C01868,33,4,261.06,3,Champions
+C01869,13,4,373.42,3,Champions
+C01870,22,2,140.98,1,Promising / Recent
+C01871,91,5,318.9,3,Champions
+C01872,346,2,132.57,2,At-Risk Regulars
+C01873,162,4,291.0,2,At-Risk Regulars
+C01874,159,2,162.26,2,At-Risk Regulars
+C01875,11,9,378.12,3,Champions
+C01876,347,1,190.57,2,At-Risk Regulars
+C01877,91,1,41.98,0,Lost / One-Time Buyers
+C01878,251,3,274.23,2,At-Risk Regulars
+C01879,26,4,110.95,1,Promising / Recent
+C01880,1,10,542.49,3,Champions
+C01881,384,1,66.77,0,Lost / One-Time Buyers
+C01882,252,2,327.93,2,At-Risk Regulars
+C01883,252,4,238.87,2,At-Risk Regulars
+C01884,209,3,514.11,2,At-Risk Regulars
+C01885,85,6,494.19,3,Champions
+C01886,56,3,265.12,2,At-Risk Regulars
+C01887,36,1,18.39,0,Lost / One-Time Buyers
+C01888,470,1,20.99,0,Lost / One-Time Buyers
+C01889,499,1,5.99,0,Lost / One-Time Buyers
+C01890,92,2,132.57,2,At-Risk Regulars
+C01891,13,3,125.36,1,Promising / Recent
+C01892,192,1,40.38,0,Lost / One-Time Buyers
+C01893,81,4,259.15,2,At-Risk Regulars
+C01894,69,9,591.21,3,Champions
+C01895,67,3,214.7,2,At-Risk Regulars
+C01896,136,2,55.18,0,Lost / One-Time Buyers
+C01897,18,5,665.62,3,Champions
+C01898,16,3,212.93,1,Promising / Recent
+C01899,11,11,676.85,3,Champions
+C01900,343,2,307.15,2,At-Risk Regulars
+C01901,77,5,191.35,3,Champions
+C01902,1,2,114.56,1,Promising / Recent
+C01903,216,1,28.98,0,Lost / One-Time Buyers
+C01904,3,8,455.21,3,Champions
+C01905,174,2,156.75,2,At-Risk Regulars
+C01906,16,6,429.79,3,Champions
+C01907,33,4,128.24,1,Promising / Recent
+C01908,20,9,487.84,3,Champions
+C01909,714,1,129.58,0,Lost / One-Time Buyers
+C01910,416,1,26.38,0,Lost / One-Time Buyers
+C01911,48,1,119.98,1,Promising / Recent
+C01912,145,3,85.87,2,At-Risk Regulars
+C01913,353,2,104.37,2,At-Risk Regulars
+C01914,4,1,112.46,1,Promising / Recent
+C01915,539,0,0.0,-1,No Delivered Orders
+C01916,404,1,231.96,2,At-Risk Regulars
+C01917,24,10,957.47,3,Champions
+C01918,27,1,77.97,1,Promising / Recent
+C01919,507,1,44.98,0,Lost / One-Time Buyers
+C01920,11,3,154.56,1,Promising / Recent
+C01921,141,4,410.9,2,At-Risk Regulars
+C01922,172,2,62.16,0,Lost / One-Time Buyers
+C01923,59,1,74.98,1,Promising / Recent
+C01924,46,5,261.91,3,Champions
+C01925,546,1,18.99,0,Lost / One-Time Buyers
+C01926,20,4,351.51,3,Champions
+C01927,277,2,49.98,0,Lost / One-Time Buyers
+C01928,6,5,186.92,3,Champions
+C01929,208,3,238.16,2,At-Risk Regulars
+C01930,293,1,20.69,0,Lost / One-Time Buyers
+C01931,727,1,78.99,0,Lost / One-Time Buyers
+C01932,142,1,23.99,0,Lost / One-Time Buyers
+C01933,70,5,238.53,3,Champions
+C01934,135,1,149.98,0,Lost / One-Time Buyers
+C01935,166,2,124.98,2,At-Risk Regulars
+C01936,14,1,128.97,1,Promising / Recent
+C01937,60,3,91.16,1,Promising / Recent
+C01938,593,1,49.98,0,Lost / One-Time Buyers
+C01939,33,1,24.29,0,Lost / One-Time Buyers
+C01940,61,1,49.98,0,Lost / One-Time Buyers
+C01941,3,6,622.9,3,Champions
+C01942,258,1,45.98,0,Lost / One-Time Buyers
+C01943,143,6,281.37,3,Champions
+C01944,326,2,78.86,0,Lost / One-Time Buyers
+C01945,251,2,116.35,2,At-Risk Regulars
+C01946,4,2,108.16,1,Promising / Recent
+C01947,216,1,65.98,0,Lost / One-Time Buyers
+C01948,699,1,29.98,0,Lost / One-Time Buyers
+C01949,12,6,344.99,3,Champions
+C01950,33,7,509.66,3,Champions
+C01951,467,1,122.82,0,Lost / One-Time Buyers
+C01952,194,2,68.97,0,Lost / One-Time Buyers
+C01953,92,5,249.07,3,Champions
+C01954,35,2,27.78,1,Promising / Recent
+C01955,33,4,299.3,3,Champions
+C01956,30,3,159.93,1,Promising / Recent
+C01957,477,1,40.99,0,Lost / One-Time Buyers
+C01958,29,3,163.76,1,Promising / Recent
+C01959,18,6,297.85,3,Champions
+C01960,12,1,28.99,1,Promising / Recent
+C01961,56,1,15.74,0,Lost / One-Time Buyers
+C01962,58,4,277.32,3,Champions
+C01963,53,2,53.57,1,Promising / Recent
+C01964,166,1,24.59,0,Lost / One-Time Buyers
+C01965,38,4,256.03,3,Champions
+C01966,279,2,83.16,0,Lost / One-Time Buyers
+C01967,124,1,42.99,0,Lost / One-Time Buyers
+C01968,155,1,14.99,0,Lost / One-Time Buyers
+C01969,98,1,85.82,0,Lost / One-Time Buyers
+C01970,36,3,145.55,1,Promising / Recent
+C01971,401,1,59.99,0,Lost / One-Time Buyers
+C01972,34,5,268.81,3,Champions
+C01973,88,3,91.7,2,At-Risk Regulars
+C01974,343,3,288.33,2,At-Risk Regulars
+C01975,404,3,183.86,2,At-Risk Regulars
+C01976,403,1,13.29,0,Lost / One-Time Buyers
+C01977,145,1,15.99,0,Lost / One-Time Buyers
+C01978,1,6,663.22,3,Champions
+C01979,186,3,118.17,2,At-Risk Regulars
+C01980,29,1,65.99,1,Promising / Recent
+C01981,57,8,735.64,3,Champions
+C01982,94,1,67.98,0,Lost / One-Time Buyers
+C01983,401,1,89.07,0,Lost / One-Time Buyers
+C01984,191,1,85.99,0,Lost / One-Time Buyers
+C01985,40,7,356.42,3,Champions
+C01986,152,1,39.99,0,Lost / One-Time Buyers
+C01987,19,7,351.06,3,Champions
+C01988,413,3,263.63,2,At-Risk Regulars
+C01989,38,4,222.73,3,Champions
+C01990,315,1,57.98,0,Lost / One-Time Buyers
+C01991,310,1,34.98,0,Lost / One-Time Buyers
+C01992,197,1,39.98,0,Lost / One-Time Buyers
+C01993,66,5,91.63,2,At-Risk Regulars
+C01994,31,3,81.46,1,Promising / Recent
+C01995,88,4,213.52,2,At-Risk Regulars
+C01996,53,4,142.56,1,Promising / Recent
+C01997,212,5,374.38,2,At-Risk Regulars
+C01998,193,1,10.39,0,Lost / One-Time Buyers
+C01999,342,1,72.99,0,Lost / One-Time Buyers
+C02000,99,2,77.75,1,Promising / Recent
+C02001,11,8,498.18,3,Champions
+C02002,28,3,156.99,1,Promising / Recent
+C02003,8,3,201.35,1,Promising / Recent
+C02004,303,1,22.99,0,Lost / One-Time Buyers
+C02005,120,2,86.57,2,At-Risk Regulars
+C02006,67,4,265.12,3,Champions
+C02007,680,1,176.75,0,Lost / One-Time Buyers
+C02008,83,2,134.06,1,Promising / Recent
+C02009,181,1,12.99,0,Lost / One-Time Buyers
+C02010,160,2,54.97,0,Lost / One-Time Buyers
+C02011,175,2,162.48,2,At-Risk Regulars
+C02012,489,1,35.99,0,Lost / One-Time Buyers
+C02013,6,10,717.79,3,Champions
+C02014,256,4,190.12,2,At-Risk Regulars
+C02015,203,1,47.98,0,Lost / One-Time Buyers
+C02016,45,4,332.53,3,Champions
+C02017,174,4,201.44,2,At-Risk Regulars
+C02018,181,3,352.7,2,At-Risk Regulars
+C02019,44,2,146.71,1,Promising / Recent
+C02020,161,1,103.08,0,Lost / One-Time Buyers
+C02021,9,3,435.32,3,Champions
+C02022,56,4,399.0,3,Champions
+C02023,274,3,197.95,2,At-Risk Regulars
+C02024,304,1,39.98,0,Lost / One-Time Buyers
+C02025,393,4,286.83,2,At-Risk Regulars
+C02026,80,1,235.96,1,Promising / Recent
+C02027,197,2,80.96,0,Lost / One-Time Buyers
+C02028,299,1,7.99,0,Lost / One-Time Buyers
+C02029,419,4,335.32,2,At-Risk Regulars
+C02030,33,1,46.79,1,Promising / Recent
+C02031,444,2,78.58,0,Lost / One-Time Buyers
+C02032,688,1,52.19,0,Lost / One-Time Buyers
+C02033,227,3,101.96,2,At-Risk Regulars
+C02034,174,1,39.09,0,Lost / One-Time Buyers
+C02035,626,1,48.98,0,Lost / One-Time Buyers
+C02036,197,2,329.59,2,At-Risk Regulars
+C02037,292,1,67.98,0,Lost / One-Time Buyers
+C02038,14,2,282.34,1,Promising / Recent
+C02039,102,3,234.91,2,At-Risk Regulars
+C02040,90,2,179.06,2,At-Risk Regulars
+C02041,70,5,238.74,3,Champions
+C02042,51,2,196.93,1,Promising / Recent
+C02043,54,6,470.88,3,Champions
+C02044,9,6,593.83,3,Champions
+C02045,237,6,591.4,3,Champions
+C02046,272,3,186.96,2,At-Risk Regulars
+C02047,135,5,244.11,2,At-Risk Regulars
+C02048,70,3,75.76,1,Promising / Recent
+C02049,59,3,321.75,2,At-Risk Regulars
+C02050,28,5,255.0,3,Champions
+C02051,408,1,16.99,0,Lost / One-Time Buyers
+C02052,99,1,71.99,0,Lost / One-Time Buyers
+C02053,127,8,541.23,3,Champions
+C02054,169,3,303.92,2,At-Risk Regulars
+C02055,35,1,14.39,0,Lost / One-Time Buyers
+C02056,39,3,268.93,1,Promising / Recent
+C02057,614,1,6.49,0,Lost / One-Time Buyers
+C02058,270,4,139.94,2,At-Risk Regulars
+C02059,64,4,153.69,2,At-Risk Regulars
+C02060,199,2,139.35,2,At-Risk Regulars
+C02061,1,2,88.56,1,Promising / Recent
+C02062,584,1,32.98,0,Lost / One-Time Buyers
+C02063,328,1,40.99,0,Lost / One-Time Buyers
+C02064,490,3,207.91,2,At-Risk Regulars
+C02065,87,6,312.98,3,Champions
+C02066,81,1,63.99,0,Lost / One-Time Buyers
+C02067,14,3,189.09,1,Promising / Recent
+C02068,14,3,105.84,1,Promising / Recent
+C02069,537,1,327.96,2,At-Risk Regulars
+C02070,32,1,29.99,1,Promising / Recent
+C02071,36,6,749.74,3,Champions
+C02072,405,2,199.96,2,At-Risk Regulars
+C02073,247,6,578.59,3,Champions
+C02074,24,3,273.04,1,Promising / Recent
+C02075,341,3,190.4,2,At-Risk Regulars
+C02076,77,4,114.4,2,At-Risk Regulars
+C02077,71,7,278.98,3,Champions
+C02078,32,2,170.75,1,Promising / Recent
+C02079,209,2,114.97,2,At-Risk Regulars
+C02080,71,2,54.23,1,Promising / Recent
+C02081,66,2,114.34,1,Promising / Recent
+C02082,208,2,138.97,2,At-Risk Regulars
+C02083,171,1,45.98,0,Lost / One-Time Buyers
+C02084,95,5,423.42,3,Champions
+C02085,68,2,217.96,1,Promising / Recent
+C02086,43,8,381.86,3,Champions
+C02087,76,4,427.94,3,Champions
+C02088,264,9,668.03,3,Champions
+C02089,145,2,99.56,2,At-Risk Regulars
+C02090,341,2,118.71,2,At-Risk Regulars
+C02091,188,1,63.98,0,Lost / One-Time Buyers
+C02092,437,2,73.48,0,Lost / One-Time Buyers
+C02093,584,2,100.71,2,At-Risk Regulars
+C02094,212,0,0.0,-1,No Delivered Orders
+C02095,411,2,200.96,2,At-Risk Regulars
+C02096,118,1,48.51,0,Lost / One-Time Buyers
+C02097,333,1,9.74,0,Lost / One-Time Buyers
+C02098,53,1,13.79,0,Lost / One-Time Buyers
+C02099,142,1,19.99,0,Lost / One-Time Buyers
+C02100,353,1,210.57,2,At-Risk Regulars
+C02101,687,1,8.99,0,Lost / One-Time Buyers
+C02102,50,0,0.0,-1,No Delivered Orders
+C02103,184,2,91.7,2,At-Risk Regulars
+C02104,233,1,15.99,0,Lost / One-Time Buyers
+C02105,32,1,77.97,1,Promising / Recent
+C02106,35,5,390.12,3,Champions
+C02107,53,1,85.99,1,Promising / Recent
+C02108,251,2,113.96,2,At-Risk Regulars
+C02109,182,5,402.86,2,At-Risk Regulars
+C02110,69,4,181.96,2,At-Risk Regulars
+C02111,585,1,76.97,0,Lost / One-Time Buyers
+C02112,17,4,375.11,3,Champions
+C02113,29,7,421.18,3,Champions
+C02114,604,2,48.58,0,Lost / One-Time Buyers
+C02115,19,1,26.09,1,Promising / Recent
+C02116,185,2,154.41,2,At-Risk Regulars
+C02117,555,1,18.89,0,Lost / One-Time Buyers
+C02118,27,6,305.94,3,Champions
+C02119,52,2,247.7,1,Promising / Recent
+C02120,14,1,28.04,1,Promising / Recent
+C02121,7,7,372.94,3,Champions
+C02122,20,6,314.26,3,Champions
+C02123,220,1,69.97,0,Lost / One-Time Buyers
+C02124,160,3,247.93,2,At-Risk Regulars
+C02125,720,1,63.74,0,Lost / One-Time Buyers
+C02126,347,3,103.77,2,At-Risk Regulars
+C02127,106,2,108.75,2,At-Risk Regulars
+C02128,177,2,157.97,2,At-Risk Regulars
+C02129,42,4,282.83,3,Champions
+C02130,12,11,539.22,3,Champions
+C02131,296,2,55.48,0,Lost / One-Time Buyers
+C02132,63,6,330.65,3,Champions
+C02133,32,7,528.73,3,Champions
+C02134,241,1,19.99,0,Lost / One-Time Buyers
+C02135,31,3,309.95,1,Promising / Recent
+C02136,84,3,247.93,2,At-Risk Regulars
+C02137,603,1,55.98,0,Lost / One-Time Buyers
+C02138,56,11,852.86,3,Champions
+C02139,602,2,99.38,2,At-Risk Regulars
+C02140,62,1,56.99,0,Lost / One-Time Buyers
+C02141,9,2,222.93,1,Promising / Recent
+C02142,291,2,111.54,2,At-Risk Regulars
+C02143,51,5,396.16,3,Champions
+C02144,69,2,19.18,0,Lost / One-Time Buyers
+C02145,204,5,298.02,2,At-Risk Regulars
+C02146,6,5,214.55,3,Champions
+C02147,26,8,383.92,3,Champions
+C02148,38,4,359.93,3,Champions
+C02149,50,1,96.47,1,Promising / Recent
+C02150,163,3,197.64,2,At-Risk Regulars
+C02151,182,1,81.97,0,Lost / One-Time Buyers
+C02152,549,1,50.38,0,Lost / One-Time Buyers
+C02153,84,2,178.97,2,At-Risk Regulars
+C02154,339,0,0.0,-1,No Delivered Orders
+C02155,569,2,106.97,2,At-Risk Regulars
+C02156,128,4,281.62,2,At-Risk Regulars
+C02157,550,3,107.06,2,At-Risk Regulars
+C02158,114,0,0.0,-1,No Delivered Orders
+C02159,62,3,143.54,1,Promising / Recent
+C02160,335,1,207.98,2,At-Risk Regulars
+C02161,96,1,138.98,1,Promising / Recent
+C02162,53,1,74.99,1,Promising / Recent
+C02163,253,1,40.99,0,Lost / One-Time Buyers
+C02164,313,0,0.0,-1,No Delivered Orders
+C02165,19,2,186.97,1,Promising / Recent
+C02166,62,2,93.98,1,Promising / Recent
+C02167,47,2,70.96,1,Promising / Recent
+C02168,1,6,521.45,3,Champions
+C02169,78,5,206.73,3,Champions
+C02170,33,11,942.7,3,Champions
+C02171,17,12,974.58,3,Champions
+C02172,320,2,266.95,2,At-Risk Regulars
+C02173,99,1,83.19,0,Lost / One-Time Buyers
+C02174,148,2,477.9,2,At-Risk Regulars
+C02175,6,3,115.97,1,Promising / Recent
+C02176,430,0,0.0,-1,No Delivered Orders
+C02177,10,2,137.21,1,Promising / Recent
+C02178,42,4,313.93,3,Champions
+C02179,522,1,8.99,0,Lost / One-Time Buyers
+C02180,293,3,285.37,2,At-Risk Regulars
+C02181,721,1,102.19,0,Lost / One-Time Buyers
+C02182,73,5,459.9,3,Champions
+C02183,606,1,133.2,0,Lost / One-Time Buyers
+C02184,157,0,0.0,-1,No Delivered Orders
+C02185,124,3,127.31,2,At-Risk Regulars
+C02186,703,2,121.56,2,At-Risk Regulars
+C02187,34,1,16.79,0,Lost / One-Time Buyers
+C02188,557,1,24.99,0,Lost / One-Time Buyers
+C02189,582,2,100.98,2,At-Risk Regulars
+C02190,104,3,146.26,2,At-Risk Regulars
+C02191,382,2,154.74,2,At-Risk Regulars
+C02192,388,1,86.99,0,Lost / One-Time Buyers
+C02193,71,1,60.99,0,Lost / One-Time Buyers
+C02194,361,2,78.97,0,Lost / One-Time Buyers
+C02195,57,2,336.18,1,Promising / Recent
+C02196,705,1,33.99,0,Lost / One-Time Buyers
+C02197,140,1,42.98,0,Lost / One-Time Buyers
+C02198,397,2,39.98,0,Lost / One-Time Buyers
+C02199,88,2,184.05,2,At-Risk Regulars
+C02200,18,7,430.97,3,Champions
+C02201,133,2,133.55,2,At-Risk Regulars
+C02202,4,4,260.94,3,Champions
+C02203,382,2,383.91,2,At-Risk Regulars
+C02204,200,1,104.99,0,Lost / One-Time Buyers
+C02205,28,3,224.81,1,Promising / Recent
+C02206,28,1,140.55,1,Promising / Recent
+C02207,317,3,283.69,2,At-Risk Regulars
+C02208,84,5,275.62,3,Champions
+C02209,38,3,255.63,1,Promising / Recent
+C02210,557,2,116.36,2,At-Risk Regulars
+C02211,54,1,13.99,0,Lost / One-Time Buyers
+C02212,78,2,123.96,1,Promising / Recent
+C02213,87,2,62.98,1,Promising / Recent
+C02214,188,1,49.48,0,Lost / One-Time Buyers
+C02215,531,3,91.16,2,At-Risk Regulars
+C02216,83,2,109.98,1,Promising / Recent
+C02217,26,1,74.99,1,Promising / Recent
+C02218,42,3,281.95,1,Promising / Recent
+C02219,172,2,115.66,2,At-Risk Regulars
+C02220,39,4,233.1,3,Champions
+C02221,565,2,279.94,2,At-Risk Regulars
+C02222,6,3,170.36,1,Promising / Recent
+C02223,2,8,529.45,3,Champions
+C02224,113,3,139.16,2,At-Risk Regulars
+C02225,10,3,373.14,3,Champions
+C02226,43,5,269.21,3,Champions
+C02227,48,4,357.39,3,Champions
+C02228,65,2,55.48,1,Promising / Recent
+C02229,88,3,263.74,2,At-Risk Regulars
+C02230,468,1,83.99,0,Lost / One-Time Buyers
+C02231,49,2,133.98,1,Promising / Recent
+C02232,423,2,46.98,0,Lost / One-Time Buyers
+C02233,149,3,213.55,2,At-Risk Regulars
+C02234,85,6,488.19,3,Champions
+C02235,569,1,156.94,0,Lost / One-Time Buyers
+C02236,25,7,276.42,3,Champions
+C02237,285,4,222.94,2,At-Risk Regulars
+C02238,20,8,484.82,3,Champions
+C02239,13,11,691.16,3,Champions
+C02240,42,1,173.17,1,Promising / Recent
+C02241,383,2,92.17,2,At-Risk Regulars
+C02242,177,1,41.98,0,Lost / One-Time Buyers
+C02243,349,2,61.67,0,Lost / One-Time Buyers
+C02244,223,0,0.0,-1,No Delivered Orders
+C02245,61,4,146.75,2,At-Risk Regulars
+C02246,382,2,327.95,2,At-Risk Regulars
+C02247,230,4,227.67,2,At-Risk Regulars
+C02248,45,1,110.96,1,Promising / Recent
+C02249,86,9,335.79,3,Champions
+C02250,502,1,91.97,0,Lost / One-Time Buyers
+C02251,189,1,108.98,0,Lost / One-Time Buyers
+C02252,319,2,56.98,0,Lost / One-Time Buyers
+C02253,545,2,56.98,0,Lost / One-Time Buyers
+C02254,392,0,0.0,-1,No Delivered Orders
+C02255,45,3,121.75,1,Promising / Recent
+C02256,36,6,493.17,3,Champions
+C02257,49,1,33.18,0,Lost / One-Time Buyers
+C02258,40,4,259.22,3,Champions
+C02259,4,14,574.62,3,Champions
+C02260,442,1,39.99,0,Lost / One-Time Buyers
+C02261,55,5,427.94,3,Champions
+C02262,75,3,272.92,2,At-Risk Regulars
+C02263,362,1,36.78,0,Lost / One-Time Buyers
+C02264,159,1,58.99,0,Lost / One-Time Buyers
+C02265,77,5,338.38,3,Champions
+C02266,47,3,70.97,1,Promising / Recent
+C02267,533,2,136.48,2,At-Risk Regulars
+C02268,21,3,95.77,1,Promising / Recent
+C02269,38,1,120.58,1,Promising / Recent
+C02270,44,3,192.74,1,Promising / Recent
+C02271,134,1,53.99,0,Lost / One-Time Buyers
+C02272,32,5,251.49,3,Champions
+C02273,25,4,121.65,1,Promising / Recent
+C02274,9,9,585.24,3,Champions
+C02275,30,12,545.4,3,Champions
+C02276,509,3,339.93,2,At-Risk Regulars
+C02277,496,1,110.98,0,Lost / One-Time Buyers
+C02278,580,1,116.38,0,Lost / One-Time Buyers
+C02279,129,1,28.99,0,Lost / One-Time Buyers
+C02280,221,2,159.95,2,At-Risk Regulars
+C02281,78,2,175.95,2,At-Risk Regulars
+C02282,47,1,36.99,0,Lost / One-Time Buyers
+C02283,232,2,93.28,2,At-Risk Regulars
+C02284,19,3,142.94,1,Promising / Recent
+C02285,43,5,290.96,3,Champions
+C02286,446,1,79.07,0,Lost / One-Time Buyers
+C02287,375,3,190.94,2,At-Risk Regulars
+C02288,459,2,78.58,0,Lost / One-Time Buyers
+C02289,216,0,0.0,-1,No Delivered Orders
+C02290,11,8,440.86,3,Champions
+C02291,481,1,12.59,0,Lost / One-Time Buyers
+C02292,22,5,301.89,3,Champions
+C02293,155,2,122.98,2,At-Risk Regulars
+C02294,27,5,361.47,3,Champions
+C02295,579,2,67.98,0,Lost / One-Time Buyers
+C02296,30,1,111.08,1,Promising / Recent
+C02297,126,2,226.95,2,At-Risk Regulars
+C02298,159,1,154.55,0,Lost / One-Time Buyers
+C02299,1,3,250.65,1,Promising / Recent
+C02300,99,2,139.92,2,At-Risk Regulars
+C02301,236,4,189.53,2,At-Risk Regulars
+C02302,142,4,137.2,2,At-Risk Regulars
+C02303,182,2,59.98,0,Lost / One-Time Buyers
+C02304,129,3,334.84,2,At-Risk Regulars
+C02305,4,1,24.99,1,Promising / Recent
+C02306,198,5,207.93,2,At-Risk Regulars
+C02307,89,1,51.98,0,Lost / One-Time Buyers
+C02308,639,1,26.99,0,Lost / One-Time Buyers
+C02309,44,1,27.99,0,Lost / One-Time Buyers
+C02310,199,4,143.96,2,At-Risk Regulars
+C02311,233,1,19.99,0,Lost / One-Time Buyers
+C02312,66,7,383.13,3,Champions
+C02313,99,3,143.35,2,At-Risk Regulars
+C02314,406,2,129.76,2,At-Risk Regulars
+C02315,367,4,209.99,2,At-Risk Regulars
+C02316,357,3,217.07,2,At-Risk Regulars
+C02317,32,1,50.38,1,Promising / Recent
+C02318,60,1,37.58,0,Lost / One-Time Buyers
+C02319,273,1,73.97,0,Lost / One-Time Buyers
+C02320,112,6,254.08,3,Champions
+C02321,222,1,20.99,0,Lost / One-Time Buyers
+C02322,166,5,346.41,2,At-Risk Regulars
+C02323,131,6,469.58,3,Champions
+C02324,25,9,827.1,3,Champions
+C02325,324,1,95.96,0,Lost / One-Time Buyers
+C02326,498,0,0.0,-1,No Delivered Orders
+C02327,248,3,142.57,2,At-Risk Regulars
+C02328,52,2,57.77,1,Promising / Recent
+C02329,65,4,360.92,3,Champions
+C02330,49,1,64.97,1,Promising / Recent
+C02331,519,2,57.18,0,Lost / One-Time Buyers
+C02332,378,1,171.96,0,Lost / One-Time Buyers
+C02333,670,1,139.16,0,Lost / One-Time Buyers
+C02334,461,1,53.99,0,Lost / One-Time Buyers
+C02335,108,3,42.97,0,Lost / One-Time Buyers
+C02336,4,9,375.38,3,Champions
+C02337,239,2,43.98,0,Lost / One-Time Buyers
+C02338,723,3,148.53,2,At-Risk Regulars
+C02339,184,2,129.36,2,At-Risk Regulars
+C02340,292,1,86.99,0,Lost / One-Time Buyers
+C02341,52,1,257.97,1,Promising / Recent
+C02342,65,2,188.97,1,Promising / Recent
+C02343,326,2,56.17,0,Lost / One-Time Buyers
+C02344,646,2,174.94,2,At-Risk Regulars
+C02345,28,3,164.17,1,Promising / Recent
+C02346,48,2,61.97,1,Promising / Recent
+C02347,654,1,73.09,0,Lost / One-Time Buyers
+C02348,422,1,62.04,0,Lost / One-Time Buyers
+C02349,183,1,51.19,0,Lost / One-Time Buyers
+C02350,350,1,51.98,0,Lost / One-Time Buyers
+C02351,32,6,316.38,3,Champions
+C02352,46,3,179.09,1,Promising / Recent
+C02353,369,0,0.0,-1,No Delivered Orders
+C02354,112,1,94.38,0,Lost / One-Time Buyers
+C02355,182,1,90.97,0,Lost / One-Time Buyers
+C02356,691,1,20.24,0,Lost / One-Time Buyers
+C02357,96,1,18.74,0,Lost / One-Time Buyers
+C02358,143,3,197.96,2,At-Risk Regulars
+C02359,275,2,140.68,2,At-Risk Regulars
+C02360,148,6,327.59,3,Champions
+C02361,19,6,357.9,3,Champions
+C02362,92,5,148.12,2,At-Risk Regulars
+C02363,271,1,29.98,0,Lost / One-Time Buyers
+C02364,572,1,72.99,0,Lost / One-Time Buyers
+C02365,55,1,42.99,0,Lost / One-Time Buyers
+C02366,170,1,86.99,0,Lost / One-Time Buyers
+C02367,123,7,313.71,3,Champions
+C02368,156,1,53.48,0,Lost / One-Time Buyers
+C02369,57,6,297.66,3,Champions
+C02370,285,3,148.97,2,At-Risk Regulars
+C02371,417,2,159.95,2,At-Risk Regulars
+C02372,10,9,658.53,3,Champions
+C02373,70,1,65.99,0,Lost / One-Time Buyers
+C02374,111,3,85.96,2,At-Risk Regulars
+C02375,37,3,151.51,1,Promising / Recent
+C02376,104,3,228.02,2,At-Risk Regulars
+C02377,107,2,118.57,2,At-Risk Regulars
+C02378,294,1,104.97,0,Lost / One-Time Buyers
+C02379,313,1,69.98,0,Lost / One-Time Buyers
+C02380,23,0,0.0,-1,No Delivered Orders
+C02381,537,2,96.38,2,At-Risk Regulars
+C02382,320,0,0.0,-1,No Delivered Orders
+C02383,150,3,383.29,2,At-Risk Regulars
+C02384,536,1,41.99,0,Lost / One-Time Buyers
+C02385,418,1,18.99,0,Lost / One-Time Buyers
+C02386,568,1,35.68,0,Lost / One-Time Buyers
+C02387,57,5,188.84,3,Champions
+C02388,54,0,0.0,-1,No Delivered Orders
+C02389,213,2,55.57,0,Lost / One-Time Buyers
+C02390,198,1,67.98,0,Lost / One-Time Buyers
+C02391,7,2,181.96,1,Promising / Recent
+C02392,541,1,18.99,0,Lost / One-Time Buyers
+C02393,5,1,83.98,1,Promising / Recent
+C02394,9,5,488.9,3,Champions
+C02395,232,3,330.81,2,At-Risk Regulars
+C02396,77,3,91.47,1,Promising / Recent
+C02397,398,1,102.18,0,Lost / One-Time Buyers
+C02398,229,1,52.48,0,Lost / One-Time Buyers
+C02399,485,1,24.99,0,Lost / One-Time Buyers
+C02400,548,1,118.97,0,Lost / One-Time Buyers
+C02401,119,1,19.99,0,Lost / One-Time Buyers
+C02402,7,2,61.68,1,Promising / Recent
+C02403,69,1,64.49,0,Lost / One-Time Buyers
+C02404,174,5,162.12,2,At-Risk Regulars
+C02405,200,1,109.62,0,Lost / One-Time Buyers
+C02406,27,5,288.26,3,Champions
+C02407,170,1,62.98,0,Lost / One-Time Buyers
+C02408,32,6,388.95,3,Champions
+C02409,41,3,83.6,1,Promising / Recent
+C02410,164,2,73.98,0,Lost / One-Time Buyers
+C02411,185,1,58.99,0,Lost / One-Time Buyers
+C02412,20,1,73.98,1,Promising / Recent
+C02413,398,3,164.73,2,At-Risk Regulars
+C02414,362,5,84.04,2,At-Risk Regulars
+C02415,89,11,729.79,3,Champions
+C02416,59,4,187.14,2,At-Risk Regulars
+C02417,133,3,231.15,2,At-Risk Regulars
+C02418,33,2,71.92,1,Promising / Recent
+C02419,108,0,0.0,-1,No Delivered Orders
+C02420,545,1,64.98,0,Lost / One-Time Buyers
+C02421,159,2,57.97,0,Lost / One-Time Buyers
+C02422,389,2,248.94,2,At-Risk Regulars
+C02423,331,0,0.0,-1,No Delivered Orders
+C02424,50,10,657.54,3,Champions
+C02425,43,5,382.75,3,Champions
+C02426,62,1,30.09,0,Lost / One-Time Buyers
+C02427,262,1,32.19,0,Lost / One-Time Buyers
+C02428,51,3,238.68,1,Promising / Recent
+C02429,605,1,13.59,0,Lost / One-Time Buyers
+C02430,367,1,41.98,0,Lost / One-Time Buyers
+C02431,51,5,224.23,3,Champions
+C02432,390,3,112.57,2,At-Risk Regulars
+C02433,347,1,74.99,0,Lost / One-Time Buyers
+C02434,149,2,183.46,2,At-Risk Regulars
+C02435,26,7,692.15,3,Champions
+C02436,78,8,623.37,3,Champions
+C02437,11,4,338.1,3,Champions
+C02438,95,1,161.97,1,Promising / Recent
+C02439,44,3,192.54,1,Promising / Recent
+C02440,389,1,79.98,0,Lost / One-Time Buyers
+C02441,646,1,72.98,0,Lost / One-Time Buyers
+C02442,10,8,501.33,3,Champions
+C02443,26,1,56.99,1,Promising / Recent
+C02444,22,4,298.13,3,Champions
+C02445,19,5,778.0,3,Champions
+C02446,56,3,113.96,1,Promising / Recent
+C02447,201,1,33.59,0,Lost / One-Time Buyers
+C02448,182,3,124.97,2,At-Risk Regulars
+C02449,94,1,24.99,0,Lost / One-Time Buyers
+C02450,167,3,226.35,2,At-Risk Regulars
+C02451,113,2,103.95,2,At-Risk Regulars
+C02452,387,1,27.99,0,Lost / One-Time Buyers
+C02453,34,10,768.39,3,Champions
+C02454,4,2,64.56,1,Promising / Recent
+C02455,13,3,222.14,1,Promising / Recent
+C02456,84,2,192.97,2,At-Risk Regulars
+C02457,407,0,0.0,-1,No Delivered Orders
+C02458,74,4,209.23,2,At-Risk Regulars
+C02459,177,1,68.08,0,Lost / One-Time Buyers
+C02460,25,4,463.7,3,Champions
+C02461,442,0,0.0,-1,No Delivered Orders
+C02462,11,3,118.55,1,Promising / Recent
+C02463,52,9,439.42,3,Champions
+C02464,403,3,141.24,2,At-Risk Regulars
+C02465,76,1,37.99,0,Lost / One-Time Buyers
+C02466,277,1,150.81,0,Lost / One-Time Buyers
+C02467,285,3,85.97,2,At-Risk Regulars
+C02468,354,0,0.0,-1,No Delivered Orders
+C02469,233,3,148.56,2,At-Risk Regulars
+C02470,206,3,345.31,2,At-Risk Regulars
+C02471,150,1,85.99,0,Lost / One-Time Buyers
+C02472,163,3,103.97,2,At-Risk Regulars
+C02473,545,1,81.22,0,Lost / One-Time Buyers
+C02474,381,1,60.99,0,Lost / One-Time Buyers
+C02475,70,2,102.95,1,Promising / Recent
+C02476,564,1,66.38,0,Lost / One-Time Buyers
+C02477,465,1,78.38,0,Lost / One-Time Buyers
+C02478,49,3,256.15,1,Promising / Recent
+C02479,157,1,28.04,0,Lost / One-Time Buyers
+C02480,30,4,217.44,3,Champions
+C02481,80,5,314.62,3,Champions
+C02482,361,1,145.98,0,Lost / One-Time Buyers
+C02483,280,2,59.37,0,Lost / One-Time Buyers
+C02484,400,1,65.58,0,Lost / One-Time Buyers
+C02485,425,1,107.57,0,Lost / One-Time Buyers
+C02486,183,6,579.74,3,Champions
+C02487,222,1,131.98,0,Lost / One-Time Buyers
+C02488,28,4,240.0,3,Champions
+C02489,93,0,0.0,-1,No Delivered Orders
+C02490,172,1,15.99,0,Lost / One-Time Buyers
+C02491,242,3,240.23,2,At-Risk Regulars
+C02492,170,7,383.66,3,Champions
+C02493,224,1,23.99,0,Lost / One-Time Buyers
+C02494,255,2,272.94,2,At-Risk Regulars
+C02495,204,3,265.95,2,At-Risk Regulars
+C02496,11,3,369.92,3,Champions
+C02497,42,4,265.55,3,Champions
+C02498,51,1,260.97,1,Promising / Recent
+C02499,229,2,124.97,2,At-Risk Regulars
+C02500,146,3,130.16,2,At-Risk Regulars
+C02501,10,3,272.15,1,Promising / Recent
+C02502,708,1,105.98,0,Lost / One-Time Buyers
+C02503,132,2,109.96,2,At-Risk Regulars
+C02504,31,2,226.01,1,Promising / Recent
+C02505,174,3,81.96,2,At-Risk Regulars
+C02506,451,4,222.72,2,At-Risk Regulars
+C02507,103,1,70.48,0,Lost / One-Time Buyers
+C02508,198,4,237.92,2,At-Risk Regulars
+C02509,636,0,0.0,-1,No Delivered Orders
+C02510,137,3,412.72,2,At-Risk Regulars
+C02511,133,1,304.94,2,At-Risk Regulars
+C02512,60,4,485.72,3,Champions
+C02513,29,2,254.95,1,Promising / Recent
+C02514,30,6,648.33,3,Champions
+C02515,272,0,0.0,-1,No Delivered Orders
+C02516,536,1,35.68,0,Lost / One-Time Buyers
+C02517,472,1,111.98,0,Lost / One-Time Buyers
+C02518,244,1,25.99,0,Lost / One-Time Buyers
+C02519,76,6,419.7,3,Champions
+C02520,158,2,72.17,0,Lost / One-Time Buyers
+C02521,100,1,77.99,0,Lost / One-Time Buyers
+C02522,91,3,95.24,2,At-Risk Regulars
+C02523,386,1,19.99,0,Lost / One-Time Buyers
+C02524,360,1,67.98,0,Lost / One-Time Buyers
+C02525,463,0,0.0,-1,No Delivered Orders
+C02526,448,0,0.0,-1,No Delivered Orders
+C02527,84,6,221.68,3,Champions
+C02528,349,2,129.72,2,At-Risk Regulars
+C02529,91,2,102.37,1,Promising / Recent
+C02530,36,1,17.24,0,Lost / One-Time Buyers
+C02531,296,0,0.0,-1,No Delivered Orders
+C02532,261,4,524.11,2,At-Risk Regulars
+C02533,81,2,158.96,2,At-Risk Regulars
+C02534,129,2,184.76,2,At-Risk Regulars
+C02535,434,1,25.99,0,Lost / One-Time Buyers
+C02536,388,1,31.98,0,Lost / One-Time Buyers
+C02537,43,3,185.37,1,Promising / Recent
+C02538,105,2,62.98,0,Lost / One-Time Buyers
+C02539,181,5,374.9,2,At-Risk Regulars
+C02540,38,2,69.98,1,Promising / Recent
+C02541,58,2,49.23,1,Promising / Recent
+C02542,23,7,431.26,3,Champions
+C02543,694,1,207.36,2,At-Risk Regulars
+C02544,108,5,460.12,3,Champions
+C02545,294,0,0.0,-1,No Delivered Orders
+C02546,39,10,565.49,3,Champions
+C02547,353,1,32.99,0,Lost / One-Time Buyers
+C02548,34,5,239.34,3,Champions
+C02549,20,2,117.98,1,Promising / Recent
+C02550,96,1,19.79,0,Lost / One-Time Buyers
+C02551,215,1,62.97,0,Lost / One-Time Buyers
+C02552,359,5,100.05,2,At-Risk Regulars
+C02553,193,2,98.07,2,At-Risk Regulars
+C02554,362,1,93.75,0,Lost / One-Time Buyers
+C02555,44,2,58.98,1,Promising / Recent
+C02556,35,1,40.79,1,Promising / Recent
+C02557,116,2,48.98,0,Lost / One-Time Buyers
+C02558,11,3,290.33,1,Promising / Recent
+C02559,504,3,113.96,2,At-Risk Regulars
+C02560,25,6,302.97,3,Champions
+C02561,46,3,254.95,1,Promising / Recent
+C02562,55,3,298.85,2,At-Risk Regulars
+C02563,33,2,114.75,1,Promising / Recent
+C02564,629,1,23.99,0,Lost / One-Time Buyers
+C02565,27,4,151.86,1,Promising / Recent
+C02566,177,3,187.44,2,At-Risk Regulars
+C02567,360,1,43.79,0,Lost / One-Time Buyers
+C02568,283,4,369.53,2,At-Risk Regulars
+C02569,33,4,630.66,3,Champions
+C02570,110,1,93.98,0,Lost / One-Time Buyers
+C02571,513,0,0.0,-1,No Delivered Orders
+C02572,3,7,324.73,3,Champions
+C02573,160,1,14.44,0,Lost / One-Time Buyers
+C02574,173,2,136.96,2,At-Risk Regulars
+C02575,368,0,0.0,-1,No Delivered Orders
+C02576,23,4,262.65,3,Champions
+C02577,457,1,33.99,0,Lost / One-Time Buyers
+C02578,159,1,44.99,0,Lost / One-Time Buyers
+C02579,14,4,297.42,3,Champions
+C02580,33,2,129.05,1,Promising / Recent
+C02581,2,4,240.18,3,Champions
+C02582,8,1,180.58,1,Promising / Recent
+C02583,96,2,151.93,2,At-Risk Regulars
+C02584,56,1,181.96,1,Promising / Recent
+C02585,680,1,57.38,0,Lost / One-Time Buyers
+C02586,301,2,60.37,0,Lost / One-Time Buyers
+C02587,413,0,0.0,-1,No Delivered Orders
+C02588,124,1,65.96,0,Lost / One-Time Buyers
+C02589,246,5,231.93,2,At-Risk Regulars
+C02590,505,3,87.06,2,At-Risk Regulars
+C02591,1,2,50.78,1,Promising / Recent
+C02592,252,1,12.99,0,Lost / One-Time Buyers
+C02593,132,0,0.0,-1,No Delivered Orders
+C02594,9,12,948.83,3,Champions
+C02595,419,1,83.18,0,Lost / One-Time Buyers
+C02596,525,0,0.0,-1,No Delivered Orders
+C02597,588,1,39.99,0,Lost / One-Time Buyers
+C02598,57,3,132.36,1,Promising / Recent
+C02599,136,3,78.97,2,At-Risk Regulars
+C02600,586,1,22.99,0,Lost / One-Time Buyers
+C02601,368,2,314.74,2,At-Risk Regulars
+C02602,34,7,349.72,3,Champions
+C02603,240,3,328.52,2,At-Risk Regulars
+C02604,9,10,481.87,3,Champions
+C02605,162,2,81.98,2,At-Risk Regulars
+C02606,96,5,189.2,2,At-Risk Regulars
+C02607,103,7,298.69,3,Champions
+C02608,131,2,128.76,2,At-Risk Regulars
+C02609,411,2,134.96,2,At-Risk Regulars
+C02610,175,1,63.28,0,Lost / One-Time Buyers
+C02611,439,4,164.94,2,At-Risk Regulars
+C02612,150,2,128.95,2,At-Risk Regulars
+C02613,156,4,211.94,2,At-Risk Regulars
+C02614,434,1,84.99,0,Lost / One-Time Buyers
+C02615,107,4,317.25,2,At-Risk Regulars
+C02616,168,3,134.65,2,At-Risk Regulars
+C02617,183,0,0.0,-1,No Delivered Orders
+C02618,411,3,97.57,2,At-Risk Regulars
+C02619,85,1,72.99,0,Lost / One-Time Buyers
+C02620,122,6,337.28,3,Champions
+C02621,297,1,26.99,0,Lost / One-Time Buyers
+C02622,50,1,35.98,0,Lost / One-Time Buyers
+C02623,8,7,470.52,3,Champions
+C02624,717,1,8.49,0,Lost / One-Time Buyers
+C02625,109,4,270.12,2,At-Risk Regulars
+C02626,506,2,123.96,2,At-Risk Regulars
+C02627,174,4,241.93,2,At-Risk Regulars
+C02628,196,3,257.91,2,At-Risk Regulars
+C02629,127,2,77.58,0,Lost / One-Time Buyers
+C02630,12,10,453.64,3,Champions
+C02631,149,2,83.98,2,At-Risk Regulars
+C02632,590,1,47.99,0,Lost / One-Time Buyers
+C02633,39,1,58.79,1,Promising / Recent
+C02634,15,8,562.41,3,Champions
+C02635,38,1,67.58,1,Promising / Recent
+C02636,50,4,232.94,3,Champions
+C02637,88,3,257.2,2,At-Risk Regulars
+C02638,76,1,39.98,0,Lost / One-Time Buyers
+C02639,230,3,72.67,2,At-Risk Regulars
+C02640,15,6,285.91,3,Champions
+C02641,111,1,72.99,0,Lost / One-Time Buyers
+C02642,8,2,162.36,1,Promising / Recent
+C02643,334,2,107.95,2,At-Risk Regulars
+C02644,352,4,80.85,2,At-Risk Regulars
+C02645,236,3,85.96,2,At-Risk Regulars
+C02646,425,1,189.98,2,At-Risk Regulars
+C02647,345,1,39.99,0,Lost / One-Time Buyers
+C02648,316,1,115.98,0,Lost / One-Time Buyers
+C02649,56,2,89.35,1,Promising / Recent
+C02650,142,2,189.75,2,At-Risk Regulars
+C02651,195,3,283.84,2,At-Risk Regulars
+C02652,176,1,68.39,0,Lost / One-Time Buyers
+C02653,142,3,252.52,2,At-Risk Regulars
+C02654,39,5,110.95,3,Champions
+C02655,195,4,222.93,2,At-Risk Regulars
+C02656,137,1,46.19,0,Lost / One-Time Buyers
+C02657,283,1,41.48,0,Lost / One-Time Buyers
+C02658,60,1,56.48,0,Lost / One-Time Buyers
+C02659,193,1,17.98,0,Lost / One-Time Buyers
+C02660,49,2,255.94,1,Promising / Recent
+C02661,531,1,62.68,0,Lost / One-Time Buyers
+C02662,223,2,132.15,2,At-Risk Regulars
+C02663,69,1,7.79,0,Lost / One-Time Buyers
+C02664,565,1,83.98,0,Lost / One-Time Buyers
+C02665,642,1,15.99,0,Lost / One-Time Buyers
+C02666,205,2,164.95,2,At-Risk Regulars
+C02667,388,1,12.99,0,Lost / One-Time Buyers
+C02668,163,2,69.98,0,Lost / One-Time Buyers
+C02669,10,3,236.94,1,Promising / Recent
+C02670,163,1,110.97,0,Lost / One-Time Buyers
+C02671,159,4,117.05,2,At-Risk Regulars
+C02672,181,1,55.98,0,Lost / One-Time Buyers
+C02673,378,2,172.55,2,At-Risk Regulars
+C02674,85,4,325.22,2,At-Risk Regulars
+C02675,707,1,16.99,0,Lost / One-Time Buyers
+C02676,227,5,288.94,2,At-Risk Regulars
+C02677,41,2,81.98,1,Promising / Recent
+C02678,676,1,35.99,0,Lost / One-Time Buyers
+C02679,9,3,291.66,1,Promising / Recent
+C02680,39,7,262.82,3,Champions
+C02681,352,2,83.67,0,Lost / One-Time Buyers
+C02682,342,1,23.98,0,Lost / One-Time Buyers
+C02683,160,6,397.9,3,Champions
+C02684,248,5,164.93,2,At-Risk Regulars
+C02685,293,1,61.18,0,Lost / One-Time Buyers
+C02686,126,1,33.99,0,Lost / One-Time Buyers
+C02687,211,1,45.99,0,Lost / One-Time Buyers
+C02688,268,2,45.97,0,Lost / One-Time Buyers
+C02689,186,1,15.99,0,Lost / One-Time Buyers
+C02690,169,5,282.53,2,At-Risk Regulars
+C02691,44,2,147.96,1,Promising / Recent
+C02692,348,4,479.48,2,At-Risk Regulars
+C02693,5,4,204.76,3,Champions
+C02694,101,3,608.91,2,At-Risk Regulars
+C02695,413,4,328.73,2,At-Risk Regulars
+C02696,327,3,196.96,2,At-Risk Regulars
+C02697,112,1,47.99,0,Lost / One-Time Buyers
+C02698,65,5,447.91,3,Champions
+C02699,261,2,91.98,2,At-Risk Regulars
+C02700,491,1,53.98,0,Lost / One-Time Buyers
+C02701,20,1,129.97,1,Promising / Recent
+C02702,11,2,113.87,1,Promising / Recent
+C02703,318,3,241.24,2,At-Risk Regulars
+C02704,75,4,100.2,2,At-Risk Regulars
+C02705,333,2,118.56,2,At-Risk Regulars
+C02706,35,5,230.91,3,Champions
+C02707,417,2,26.18,0,Lost / One-Time Buyers
+C02708,25,4,245.32,3,Champions
+C02709,664,1,171.98,0,Lost / One-Time Buyers
+C02710,13,5,340.64,3,Champions
+C02711,29,4,312.47,3,Champions
+C02712,121,7,416.77,3,Champions
+C02713,432,1,113.57,0,Lost / One-Time Buyers
+C02714,36,1,18.87,0,Lost / One-Time Buyers
+C02715,11,4,410.0,3,Champions
+C02716,1,4,208.43,1,Promising / Recent
+C02717,402,1,143.36,0,Lost / One-Time Buyers
+C02718,2,3,130.14,1,Promising / Recent
+C02719,53,2,93.98,1,Promising / Recent
+C02720,25,0,0.0,-1,No Delivered Orders
+C02721,24,8,775.17,3,Champions
+C02722,91,4,345.28,2,At-Risk Regulars
+C02723,473,1,19.99,0,Lost / One-Time Buyers
+C02724,57,7,337.93,3,Champions
+C02725,394,2,116.96,2,At-Risk Regulars
+C02726,264,1,86.99,0,Lost / One-Time Buyers
+C02727,127,5,185.22,2,At-Risk Regulars
+C02728,42,6,367.1,3,Champions
+C02729,60,2,124.85,1,Promising / Recent
+C02730,544,1,13.99,0,Lost / One-Time Buyers
+C02731,414,1,84.96,0,Lost / One-Time Buyers
+C02732,3,4,102.04,1,Promising / Recent
+C02733,155,4,280.91,2,At-Risk Regulars
+C02734,40,3,276.96,1,Promising / Recent
+C02735,247,6,385.09,2,At-Risk Regulars
+C02736,215,3,167.95,2,At-Risk Regulars
+C02737,203,2,89.98,2,At-Risk Regulars
+C02738,548,3,328.44,2,At-Risk Regulars
+C02739,64,6,311.25,3,Champions
+C02740,536,1,66.99,0,Lost / One-Time Buyers
+C02741,28,2,40.77,1,Promising / Recent
+C02742,282,1,25.99,0,Lost / One-Time Buyers
+C02743,94,1,345.94,2,At-Risk Regulars
+C02744,480,1,97.93,0,Lost / One-Time Buyers
+C02745,117,1,66.99,0,Lost / One-Time Buyers
+C02746,164,4,208.72,2,At-Risk Regulars
+C02747,709,0,0.0,-1,No Delivered Orders
+C02748,73,9,497.75,3,Champions
+C02749,4,12,1441.43,3,Champions
+C02750,100,1,274.96,2,At-Risk Regulars
+C02751,36,7,336.28,3,Champions
+C02752,77,2,407.94,2,At-Risk Regulars
+C02753,56,3,156.96,1,Promising / Recent
+C02754,42,6,646.35,3,Champions
+C02755,667,2,184.93,2,At-Risk Regulars
+C02756,168,4,215.2,2,At-Risk Regulars
+C02757,132,3,108.95,2,At-Risk Regulars
+C02758,509,0,0.0,-1,No Delivered Orders
+C02759,54,3,220.13,1,Promising / Recent
+C02760,27,1,57.99,1,Promising / Recent
+C02761,44,2,123.96,1,Promising / Recent
+C02762,147,1,8.49,0,Lost / One-Time Buyers
+C02763,91,8,700.13,3,Champions
+C02764,61,5,402.4,3,Champions
+C02765,54,7,307.24,3,Champions
+C02766,5,4,101.96,1,Promising / Recent
+C02767,35,4,301.87,3,Champions
+C02768,43,1,14.99,0,Lost / One-Time Buyers
+C02769,18,2,56.97,1,Promising / Recent
+C02770,13,6,347.32,3,Champions
+C02771,47,8,567.12,3,Champions
+C02772,480,1,16.99,0,Lost / One-Time Buyers
+C02773,334,3,260.34,2,At-Risk Regulars
+C02774,85,1,37.98,0,Lost / One-Time Buyers
+C02775,134,2,207.15,2,At-Risk Regulars
+C02776,101,1,59.98,0,Lost / One-Time Buyers
+C02777,38,6,486.97,3,Champions
+C02778,165,2,71.87,0,Lost / One-Time Buyers
+C02779,3,4,184.95,1,Promising / Recent
+C02780,175,1,93.98,0,Lost / One-Time Buyers
+C02781,33,3,208.52,1,Promising / Recent
+C02782,181,3,269.95,2,At-Risk Regulars
+C02783,181,3,130.27,2,At-Risk Regulars
+C02784,227,1,41.98,0,Lost / One-Time Buyers
+C02785,47,1,91.98,1,Promising / Recent
+C02786,133,1,51.73,0,Lost / One-Time Buyers
+C02787,347,2,47.27,0,Lost / One-Time Buyers
+C02788,190,2,70.18,0,Lost / One-Time Buyers
+C02789,132,2,266.95,2,At-Risk Regulars
+C02790,208,3,151.46,2,At-Risk Regulars
+C02791,59,5,474.97,3,Champions
+C02792,395,1,39.99,0,Lost / One-Time Buyers
+C02793,117,6,318.27,3,Champions
+C02794,6,10,630.58,3,Champions
+C02795,402,1,64.57,0,Lost / One-Time Buyers
+C02796,123,2,252.9,2,At-Risk Regulars
+C02797,328,3,166.06,2,At-Risk Regulars
+C02798,8,15,1139.15,3,Champions
+C02799,155,4,145.63,2,At-Risk Regulars
+C02800,12,5,203.91,3,Champions
+C02801,400,1,25.89,0,Lost / One-Time Buyers
+C02802,52,4,202.44,3,Champions
+C02803,337,2,158.96,2,At-Risk Regulars
+C02804,212,2,251.97,2,At-Risk Regulars
+C02805,40,3,157.55,1,Promising / Recent
+C02806,18,3,288.94,1,Promising / Recent
+C02807,12,4,169.95,1,Promising / Recent
+C02808,109,1,19.99,0,Lost / One-Time Buyers
+C02809,343,1,74.99,0,Lost / One-Time Buyers
+C02810,65,5,361.89,3,Champions
+C02811,409,2,119.98,2,At-Risk Regulars
+C02812,14,1,32.99,1,Promising / Recent
+C02813,223,3,166.15,2,At-Risk Regulars
+C02814,62,2,86.98,1,Promising / Recent
+C02815,48,1,25.99,0,Lost / One-Time Buyers
+C02816,5,2,145.26,1,Promising / Recent
+C02817,11,4,132.65,1,Promising / Recent
+C02818,77,3,183.93,2,At-Risk Regulars
+C02819,3,11,1079.29,3,Champions
+C02820,704,1,91.98,0,Lost / One-Time Buyers
+C02821,235,1,18.89,0,Lost / One-Time Buyers
+C02822,96,9,653.2,3,Champions
+C02823,124,2,93.06,2,At-Risk Regulars
+C02824,245,1,57.99,0,Lost / One-Time Buyers
+C02825,24,3,368.94,3,Champions
+C02826,410,1,56.99,0,Lost / One-Time Buyers
+C02827,410,5,360.4,2,At-Risk Regulars
+C02828,14,1,53.98,1,Promising / Recent
+C02829,179,4,208.96,2,At-Risk Regulars
+C02830,93,9,423.58,3,Champions
+C02831,166,2,184.16,2,At-Risk Regulars
+C02832,56,3,235.91,2,At-Risk Regulars
+C02833,344,1,11.19,0,Lost / One-Time Buyers
+C02834,29,6,508.92,3,Champions
+C02835,14,13,670.03,3,Champions
+C02836,149,1,15.99,0,Lost / One-Time Buyers
+C02837,442,3,143.47,2,At-Risk Regulars
+C02838,238,4,468.11,2,At-Risk Regulars
+C02839,269,1,35.69,0,Lost / One-Time Buyers
+C02840,235,1,87.98,0,Lost / One-Time Buyers
+C02841,391,1,13.99,0,Lost / One-Time Buyers
+C02842,175,4,228.07,2,At-Risk Regulars
+C02843,57,1,53.98,0,Lost / One-Time Buyers
+C02844,99,2,64.73,0,Lost / One-Time Buyers
+C02845,721,1,26.99,0,Lost / One-Time Buyers
+C02846,30,4,211.35,3,Champions
+C02847,2,7,826.03,3,Champions
+C02848,22,3,333.41,3,Champions
+C02849,52,1,22.99,0,Lost / One-Time Buyers
+C02850,34,1,32.78,1,Promising / Recent
+C02851,159,3,423.89,2,At-Risk Regulars
+C02852,25,2,87.47,1,Promising / Recent
+C02853,339,1,54.88,0,Lost / One-Time Buyers
+C02854,22,4,151.23,1,Promising / Recent
+C02855,109,1,42.99,0,Lost / One-Time Buyers
+C02856,80,1,56.99,0,Lost / One-Time Buyers
+C02857,323,3,230.7,2,At-Risk Regulars
+C02858,108,2,126.97,2,At-Risk Regulars
+C02859,20,7,380.81,3,Champions
+C02860,121,4,475.38,2,At-Risk Regulars
+C02861,25,2,177.95,1,Promising / Recent
+C02862,108,2,97.16,2,At-Risk Regulars
+C02863,265,5,257.98,2,At-Risk Regulars
+C02864,51,3,143.45,1,Promising / Recent
+C02865,274,2,323.95,2,At-Risk Regulars
+C02866,405,0,0.0,-1,No Delivered Orders
+C02867,382,3,283.93,2,At-Risk Regulars
+C02868,49,7,536.74,3,Champions
+C02869,299,1,18.74,0,Lost / One-Time Buyers
+C02870,115,2,175.96,2,At-Risk Regulars
+C02871,19,5,628.42,3,Champions
+C02872,244,1,26.39,0,Lost / One-Time Buyers
+C02873,514,1,41.99,0,Lost / One-Time Buyers
+C02874,98,6,504.14,3,Champions
+C02875,335,3,176.94,2,At-Risk Regulars
+C02876,390,2,64.78,0,Lost / One-Time Buyers
+C02877,409,1,51.98,0,Lost / One-Time Buyers
+C02878,284,1,166.97,0,Lost / One-Time Buyers
+C02879,110,3,107.16,2,At-Risk Regulars
+C02880,567,1,15.99,0,Lost / One-Time Buyers
+C02881,259,2,82.98,0,Lost / One-Time Buyers
+C02882,213,1,12.99,0,Lost / One-Time Buyers
+C02883,19,5,331.8,3,Champions
+C02884,51,4,203.63,3,Champions
+C02885,60,4,162.95,2,At-Risk Regulars
+C02886,59,5,479.49,3,Champions
+C02887,70,0,0.0,-1,No Delivered Orders
+C02888,27,1,52.58,1,Promising / Recent
+C02889,64,3,276.96,2,At-Risk Regulars
+C02890,97,3,231.95,2,At-Risk Regulars
+C02891,135,2,157.57,2,At-Risk Regulars
+C02892,491,2,131.98,2,At-Risk Regulars
+C02893,413,1,53.98,0,Lost / One-Time Buyers
+C02894,25,3,481.02,3,Champions
+C02895,56,2,123.97,1,Promising / Recent
+C02896,76,2,90.86,1,Promising / Recent
+C02897,158,3,133.96,2,At-Risk Regulars
+C02898,148,1,42.99,0,Lost / One-Time Buyers
+C02899,60,2,186.97,1,Promising / Recent
+C02900,359,1,39.99,0,Lost / One-Time Buyers
+C02901,338,0,0.0,-1,No Delivered Orders
+C02902,315,3,404.68,2,At-Risk Regulars
+C02903,147,2,213.15,2,At-Risk Regulars
+C02904,375,2,138.98,2,At-Risk Regulars
+C02905,305,1,93.67,0,Lost / One-Time Buyers
+C02906,327,3,108.96,2,At-Risk Regulars
+C02907,292,1,10.19,0,Lost / One-Time Buyers
+C02908,453,0,0.0,-1,No Delivered Orders
+C02909,80,4,263.81,2,At-Risk Regulars
+C02910,26,1,55.98,1,Promising / Recent
+C02911,315,1,156.95,0,Lost / One-Time Buyers
+C02912,197,2,69.03,0,Lost / One-Time Buyers
+C02913,37,1,65.07,1,Promising / Recent
+C02914,72,4,485.42,3,Champions
+C02915,81,3,84.52,2,At-Risk Regulars
+C02916,83,2,146.95,2,At-Risk Regulars
+C02917,79,1,39.99,0,Lost / One-Time Buyers
+C02918,104,7,720.14,3,Champions
+C02919,301,1,85.62,0,Lost / One-Time Buyers
+C02920,445,1,22.99,0,Lost / One-Time Buyers
+C02921,12,2,219.25,1,Promising / Recent
+C02922,185,1,141.95,0,Lost / One-Time Buyers
+C02923,511,3,217.93,2,At-Risk Regulars
+C02924,40,1,70.28,1,Promising / Recent
+C02925,61,2,106.06,1,Promising / Recent
+C02926,587,2,95.61,2,At-Risk Regulars
+C02927,69,2,171.98,1,Promising / Recent
+C02928,18,2,129.97,1,Promising / Recent
+C02929,536,2,82.58,0,Lost / One-Time Buyers
+C02930,255,4,119.2,2,At-Risk Regulars
+C02931,92,2,159.56,2,At-Risk Regulars
+C02932,167,2,202.96,2,At-Risk Regulars
+C02933,63,12,758.89,3,Champions
+C02934,39,7,430.02,3,Champions
+C02935,71,1,233.97,1,Promising / Recent
+C02936,145,2,275.25,2,At-Risk Regulars
+C02937,302,0,0.0,-1,No Delivered Orders
+C02938,168,1,61.18,0,Lost / One-Time Buyers
+C02939,236,5,195.94,2,At-Risk Regulars
+C02940,193,2,206.92,2,At-Risk Regulars
+C02941,41,4,353.93,3,Champions
+C02942,36,3,87.45,1,Promising / Recent
+C02943,444,1,28.99,0,Lost / One-Time Buyers
+C02944,29,2,106.46,1,Promising / Recent
+C02945,606,1,42.99,0,Lost / One-Time Buyers
+C02946,46,3,349.16,3,Champions
+C02947,400,3,242.63,2,At-Risk Regulars
+C02948,112,6,566.08,3,Champions
+C02949,112,0,0.0,-1,No Delivered Orders
+C02950,265,2,139.75,2,At-Risk Regulars
+C02951,304,1,25.99,0,Lost / One-Time Buyers
+C02952,408,1,20.99,0,Lost / One-Time Buyers
+C02953,34,5,155.81,3,Champions
+C02954,27,5,241.69,3,Champions
+C02955,70,2,90.95,1,Promising / Recent
+C02956,618,1,271.95,2,At-Risk Regulars
+C02957,33,3,153.57,1,Promising / Recent
+C02958,47,5,308.03,3,Champions
+C02959,260,3,157.95,2,At-Risk Regulars
+C02960,44,7,956.83,3,Champions
+C02961,65,4,323.92,3,Champions
+C02962,168,0,0.0,-1,No Delivered Orders
+C02963,705,1,163.96,0,Lost / One-Time Buyers
+C02964,69,2,89.97,1,Promising / Recent
+C02965,345,2,76.77,0,Lost / One-Time Buyers
+C02966,49,4,138.35,1,Promising / Recent
+C02967,113,4,369.71,2,At-Risk Regulars
+C02968,188,3,102.96,2,At-Risk Regulars
+C02969,96,3,66.47,2,At-Risk Regulars
+C02970,404,1,66.99,0,Lost / One-Time Buyers
+C02971,75,5,261.0,3,Champions
+C02972,230,1,40.49,0,Lost / One-Time Buyers
+C02973,103,3,331.94,2,At-Risk Regulars
+C02974,45,8,593.54,3,Champions
+C02975,11,2,111.17,1,Promising / Recent
+C02976,130,1,98.98,0,Lost / One-Time Buyers
+C02977,169,5,327.1,2,At-Risk Regulars
+C02978,176,6,215.43,2,At-Risk Regulars
+C02979,321,1,15.99,0,Lost / One-Time Buyers
+C02980,106,3,146.97,2,At-Risk Regulars
+C02981,258,1,16.49,0,Lost / One-Time Buyers
+C02982,179,3,64.52,2,At-Risk Regulars
+C02983,174,3,50.37,2,At-Risk Regulars
+C02984,114,1,117.98,0,Lost / One-Time Buyers
+C02985,501,1,91.58,0,Lost / One-Time Buyers
+C02986,5,2,98.07,1,Promising / Recent
+C02987,658,1,17.99,0,Lost / One-Time Buyers
+C02988,2,7,230.91,3,Champions
+C02989,111,1,57.98,0,Lost / One-Time Buyers
+C02990,57,6,395.18,3,Champions
+C02991,337,1,15.59,0,Lost / One-Time Buyers
+C02992,10,7,609.0,3,Champions
+C02993,137,6,288.62,3,Champions
+C02994,87,1,45.99,0,Lost / One-Time Buyers
+C02995,83,1,85.99,0,Lost / One-Time Buyers
+C02996,84,2,111.75,1,Promising / Recent
+C02997,718,1,25.99,0,Lost / One-Time Buyers
+C02998,258,3,228.76,2,At-Risk Regulars
+C02999,45,4,313.93,3,Champions
+C03000,4,1,74.77,1,Promising / Recent
