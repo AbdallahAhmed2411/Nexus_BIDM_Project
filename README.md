@@ -198,7 +198,7 @@ Nexus_BIDM_Project/
 | 4. Python analysis | EDA and feature engineering | [`notebooks/01_EDA.ipynb`](notebooks/01_EDA.ipynb) |
 | 5. Data mining | Association · Clustering · Classification | [`notebooks/`](notebooks/) · [`ml_outputs/`](ml_outputs/) |
 | 6. Dashboards | Power BI report and Streamlit app | [`powerbi/`](powerbi/) · [`streamlit_app/`](streamlit_app/) · [`reports/`](reports/) |
-| 7. Insights | Business insights and recommendations | [`reports/`](reports/) |
+| 7. Insights | Business insights and recommendations | [`reports/Team_Insights_and_Recommendations_Report.docx`](reports/Team_Insights_and_Recommendations_Report.docx) |
 | Live demo | Walkthrough of architecture, models, dashboards and findings | [`docs/presentation/`](docs/presentation/) |
 
 ---
