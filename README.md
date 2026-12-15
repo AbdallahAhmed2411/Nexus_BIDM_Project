@@ -139,14 +139,23 @@ A Home Page plus two dashboards, each built for one stakeholder, on top of the G
   <img src="powerbi/screenshots/powerbi_screenshots_customer_market.png" alt="Power BI dashboard: Customer and Market" width="100%">
 </p>
 
-### Python (Streamlit)
+### Python (Streamlit): Nexus Dashboard
 
-Interactive dashboard with dynamic filters, KPI cards and Plotly charts, covering the same two stakeholder views as Power BI. Run it with `streamlit run streamlit_app/app.py`.
+Interactive ASOS Online Retail analytics dashboard built with Streamlit and Plotly, with dynamic filters and KPI cards. It has five modules: Merchandising & Returns, Customer & Market, Association Rules, RFM Segmentation and Return Prediction.
 
-<!-- Add after the app is finished:
-<p align="center"><img src="streamlit_app/screenshots/merchandising_returns.png" width="100%"></p>
-<p align="center"><img src="streamlit_app/screenshots/customer_market.png" width="100%"></p>
--->
+Live app: [nexusdashboardproject.streamlit.app](https://nexusdashboardproject.streamlit.app/)
+
+#### Home
+
+<p align="center"><img src="streamlit_app/screenshots/Home.png" width="100%"></p>
+
+#### Merchandising & Returns
+
+<p align="center"><img src="streamlit_app/screenshots/Merchandising___Returns.png" width="100%"></p>
+
+#### Association Rules
+
+<p align="center"><img src="streamlit_app/screenshots/Association_Rules.png" width="100%"></p>
 
 ---
 
