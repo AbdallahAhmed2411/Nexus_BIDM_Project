@@ -147,7 +147,7 @@ Live app: [nexusdashboardproject.streamlit.app](https://nexusdashboardproject.st
 
 #### Home
 
-<p align="center"><img src="python_dashboard/screenshots/Home.png" width="100%"></p>
+<p align="center"><img src="python_dashboard/screenshots/Home.png" width="75%"></p>
 
 #### Merchandising & Returns
 
