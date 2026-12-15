@@ -219,7 +219,7 @@ Nexus_BIDM_Project/
 2. **OLAP.** Run the scripts in `sql/02_olap/`.
 3. **Notebooks.** `pip install -r notebooks/requirements.txt`, then run `01_EDA` to `04_Classification_Returns` in order. Input is `data/raw/Data_Raw_ASOS_Style_Orders.csv`; cleaned and feature files are in `data/processed/`, model outputs in `ml_outputs/`. Set the file paths at the top of each notebook to these folders.
 4. **Power BI.** Open `powerbi/ASOS_BIDM_Dashboard.pbix` and point the data source to your SQL Server instance.
-5. **Streamlit.** `pip install -r streamlit_app/requirements.txt`, then `streamlit run streamlit_app/app.py`.
+5. **Streamlit.** `pip install -r streamlit_app/requirements.txt`, then `streamlit run streamlit_app/Home.py`.
 
 ---
 
