@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="docs/images/Data_Analytics_Architecture_Dark.png" alt="Project flowchart: from business understanding to strategic recommendations" width="100%">
-</p>
+
 
 <h1 align="center">ASOS Online Retail Analytics</h1>
 <p align="center"><b>End-to-end Business Intelligence & Data Mining solution</b><br>
@@ -48,6 +46,9 @@ The solution uses a **SQL Server data warehouse** and **OLAP** analysis for the 
 ---
 
 ## Solution Architecture
+<p align="center">
+  <img src="docs/images/Data_Analytics_Architecture_Dark.png" alt="Project flowchart: from business understanding to strategic recommendations" width="100%">
+</p>
 
 ### High-Level Architecture
 
