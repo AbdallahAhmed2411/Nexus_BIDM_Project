@@ -1,0 +1,7 @@
+streamlit>=1.40,<1.50
+pandas>=2.0
+numpy>=1.24
+plotly>=5.20
+# Optional - only if you load the Gold view from SQL Server instead of the CSV files:
+# sqlalchemy>=2.0
+# pyodbc>=5.0
