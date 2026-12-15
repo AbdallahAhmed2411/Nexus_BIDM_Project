@@ -14,8 +14,6 @@ rules = ui.get_rules()
 
 st.title("Association Rules: what is bought together?")
 ui.bq("BQ5")
-st.caption("Apriori on order baskets, items = sub-categories (Group 2 output: association_rules.csv). "
-           "Rules are computed over the full 2024-2025 history, so the order filters do not apply on this page.")
 
 # ---- in-page controls ------------------------------------------------------------
 c1, c2, c3, c4 = st.columns(4)
@@ -53,31 +51,59 @@ TITLE_BLUE = "#3B82F6"
 STRENGTH_COLORS = {"Strong": "#3B82F6", "Moderate": "#FB923C", "Weak / chance-level": "#F472B6"}
 left, right = st.columns(2)
 
-# ---- support vs confidence: one colour per strength, bubble size = lift ----
+#---- support vs confidence: top 6 bundle candidates, names in a spaced column on the right with thin lines ----
+bundle = (view.groupby("pair_key").agg(directions=("rule", "count"), lift=("lift", "max"),
+                                         baskets=("support_count", "max")).reset_index())
+bundle = bundle[bundle["directions"] >= 2].sort_values("lift", ascending=False).head(6).reset_index(drop=True)
+
+# the point of each bundle = its rule with the highest lift
+point_of = {}
+for _, b in bundle.iterrows():
+    point_of[b["pair_key"]] = view[view["pair_key"] == b["pair_key"]].nlargest(1, "lift").iloc[0]
+
+max_x = float(view["support"].max())
+min_x = float(view["support"].min())
+LABEL_X = max_x * 1.25            # the column of name boxes, to the right of the bubbles
+TOP_Y, STEP = 0.74, 0.1           # vertical spacing between boxes, so they never touch
+
 fig = go.Figure()
 for s in [x for x in ["Strong", "Moderate", "Weak / chance-level"] if x in set(view["strength"])]:
     d = view[view["strength"] == s]
     fig.add_trace(go.Scatter(
-        x=d["support"], y=d["confidence"], mode="markers", name=s,
+        x=d["support"], y=d["confidence"], name=s, mode="markers",
         marker=dict(size=[min(max(v * 8, 8), 40) for v in d["lift"]], color=STRENGTH_COLORS[s],
                     opacity=0.9, line=dict(color="#FFFFFF", width=0.8)),
         customdata=d[["rule", "support_count", "lift"]].values,
         hovertemplate="%{customdata[0]}<br>Baskets %{customdata[1]:,}<br>Lift %{customdata[2]:.2f}"
                       "<br>Support %{x:.2%}<br>Confidence %{y:.1%}<extra></extra>"))
-fig.update_xaxes(title_text="Support", tickformat=".1%", gridcolor=GRID_BLUE, zeroline=False,
+
+for k, b in bundle.iterrows():
+    p = point_of[b["pair_key"]]
+    y_box = TOP_Y - k * STEP
+    # thin line from the bubble to the box
+    fig.add_shape(type="line", x0=p["support"], y0=p["confidence"], x1=LABEL_X, y1=y_box,
+                  line=dict(color="rgba(255,255,255,0.55)", width=1))
+    # name box
+    fig.add_annotation(
+        x=LABEL_X, y=y_box, xanchor="left", yanchor="middle", showarrow=False,
+        text=f"{b['pair_key']}<br><b>Lift {b['lift']:.2f}</b>",
+        font=dict(color="#FFFFFF", size=12), bgcolor="rgba(11,34,56,0.9)",
+        bordercolor="#60A5FA", borderwidth=1, borderpad=4, align="left")
+
+fig.update_xaxes(title_text="Support", tickmode="linear", tick0=0, dtick=0.02, tickformat=".0%",
+                 gridcolor=GRID_BLUE, zeroline=False, range=[0, 0.16],
                  title_font=dict(color=TEXT_WHITE), tickfont=dict(color=TEXT_WHITE, size=12))
 fig.update_yaxes(title_text="Confidence", tickformat=".0%", gridcolor=GRID_BLUE, zeroline=False,
-                 title_font=dict(color=TEXT_WHITE), tickfont=dict(color=TEXT_WHITE, size=12))
+                 range=[0, 0.8], title_font=dict(color=TEXT_WHITE), tickfont=dict(color=TEXT_WHITE, size=12))
 fig.update_layout(
     title=dict(text="Support vs confidence (bubble = lift)", x=0, xanchor="left",
                font=dict(color=TITLE_BLUE, size=20)),
     legend=dict(orientation="h", x=0, xanchor="left", y=-0.2, yanchor="top",
                 bgcolor="rgba(0,0,0,0)", font=dict(color=TEXT_WHITE, size=13)),
     plot_bgcolor="rgba(0,0,0,0)", paper_bgcolor="rgba(0,0,0,0)",
-    margin=dict(l=10, r=10, t=60, b=60))
+    height=520, margin=dict(l=10, r=10, t=60, b=60))
 with left:
     st.plotly_chart(fig, use_container_width=True, key="ar_scatter")
-
 # ---- top rules by lift: bars coloured by strength ----
 top = view.nlargest(12, "lift").sort_values("lift")
 fig = go.Figure(go.Bar(
