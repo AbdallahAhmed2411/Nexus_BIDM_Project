@@ -227,10 +227,10 @@ Nexus_BIDM_Project/
 
 | Track | Responsibility | Members |
 |---|---|---|
-| SQL Data Warehouse | Bronze, Silver, Gold layers and data-quality report | _names_ |
-| EDA & Data Mining | EDA, association rules, clustering, classification | _names_ |
-| SQL Queries & OLAP | OLAP operations & insights | _names_ |
-| Power BI | Dashboards, DAX measures, insights | _names_ |
-| Python Dashboard | Streamlit application | _names_ |
+| SQL Data Warehouse | Bronze, Silver, Gold layers and data-quality report | _Mohamed Eid Abdul Karim,Rwan Harby Radwan Mohamed,Abdelrahman Mohamed Elsayed Mahmoud,Ismail Samir Elsayed Hassan_ |
+| EDA & Data Mining | EDA, association rules, clustering, classification | _Shahd Mohamed Mohamed Awad,Roaa Amin Ebrahim Elsayed,Khadija Raeid Abdelrahman Abouelhossein_ |
+| SQL Queries & OLAP | OLAP operations & insights | _Mariam Mohamed Abdelrazek Abdelsamea,Salma Tarek Mohy Eldin Mohamed_ |
+| Power BI | Dashboards, DAX measures, insights | _Shahd Mohamed Ali Abd Elhamed,Nerin Mahmoud Ahmed Maysra,Ismail Samir Elsayed Hassan_ |
+| Python Dashboard | Streamlit application | _Abdallah Ahmed Badry Attia,Omar Talal Qubaisi Darwish_ |
 
 *Faculty of Business · Management Information Systems · Business Intelligence & Data Mining.*
