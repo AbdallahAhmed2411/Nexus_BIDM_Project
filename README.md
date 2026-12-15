@@ -147,15 +147,15 @@ Live app: [nexusdashboardproject.streamlit.app](https://nexusdashboardproject.st
 
 #### Home
 
-<p align="center"><img src="pytho_dashboard/screenshots/Home.png" width="100%"></p>
+<p align="center"><img src="python_dashboard/screenshots/Home.png" width="100%"></p>
 
 #### Merchandising & Returns
 
-<p align="center"><img src="pytho_dashboard/screenshots/Merchandising___Returns.png" width="100%"></p>
+<p align="center"><img src="python_dashboard/screenshots/Merchandising___Returns.png" width="100%"></p>
 
 #### Association Rules
 
-<p align="center"><img src="pytho_dashboard/screenshots/Association_Rules.png" width="100%"></p>
+<p align="center"><img src="python_dashboard/screenshots/Association_Rules.png" width="100%"></p>
 
 ---
 
